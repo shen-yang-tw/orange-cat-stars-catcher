@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B102B"/>
+      <stop offset="0.55" stop-color="#20265B"/>
+      <stop offset="1" stop-color="#4A2E5C"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.72" cy="0.2" r="0.5">
+      <stop offset="0" stop-color="#FFE08A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE08A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDB85F"/>
+      <stop offset="0.65" stop-color="#F39A3F"/>
+      <stop offset="1" stop-color="#E07E26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4B8"/>
+      <stop offset="0.5" stop-color="#FFD25A"/>
+      <stop offset="1" stop-color="#F59E1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <rect width="512" height="512" rx="112" fill="url(#halo)"/>
+  <circle cx="94" cy="80" r="5" fill="#FFF8E6" opacity="0.85"/>
+  <circle cx="438" cy="112" r="7" fill="#FFE8B5" opacity="0.9"/>
+  <circle cx="392" cy="60" r="4" fill="#DCE6FF" opacity="0.8"/>
+  <circle cx="150" cy="160" r="4" fill="#DCE6FF" opacity="0.65"/>
+  <circle cx="70" cy="228" r="3.5" fill="#FFF8E6" opacity="0.6"/>
+  <!-- 橘貓 -->
+  <path d="M126 214 L142 112 Q146 96 160 108 L216 164 Z" fill="#F5A144" stroke="#6A3413" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M148 180 L154 130 L188 162 Z" fill="#FFB1B8"/>
+  <path d="M386 214 L370 112 Q366 96 352 108 L296 164 Z" fill="#F5A144" stroke="#6A3413" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M364 180 L358 130 L324 162 Z" fill="#FFB1B8"/>
+  <ellipse cx="256" cy="266" rx="164" ry="142" fill="url(#fur)" stroke="#6A3413" stroke-width="12"/>
+  <!-- 額頭虎斑 -->
+  <path d="M256 146 V186 M222 148 L230 184 M290 148 L282 184" stroke="#C8651B" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M122 242 L154 250 M126 274 L158 276 M390 242 L358 250 M386 274 L354 276" stroke="#C8651B" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- 腮紅 -->
+  <ellipse cx="160" cy="304" rx="26" ry="15" fill="#FF7D76" opacity="0.45"/>
+  <ellipse cx="352" cy="304" rx="26" ry="15" fill="#FF7D76" opacity="0.45"/>
+  <!-- 眼睛 -->
+  <ellipse cx="206" cy="258" rx="25" ry="31" fill="#38221A"/>
+  <ellipse cx="306" cy="258" rx="25" ry="31" fill="#38221A"/>
+  <ellipse cx="206" cy="268" rx="16" ry="14" fill="#965D2C" opacity="0.65"/>
+  <ellipse cx="306" cy="268" rx="16" ry="14" fill="#965D2C" opacity="0.65"/>
+  <circle cx="198" cy="247" r="10" fill="#FFFFFF"/>
+  <circle cx="298" cy="247" r="10" fill="#FFFFFF"/>
+  <circle cx="215" cy="269" r="4.5" fill="#FFFFFF"/>
+  <circle cx="315" cy="269" r="4.5" fill="#FFFFFF"/>
+  <!-- 口鼻 -->
+  <ellipse cx="256" cy="318" rx="64" ry="44" fill="#FFF0D2"/>
+  <path d="M240 296 Q256 288 272 296 Q270 312 256 318 Q242 312 240 296 Z" fill="#FF8B9B" stroke="#8C3B4A" stroke-width="5"/>
+  <path d="M256 318 V328 M256 328 Q244 344 228 334 M256 328 Q268 344 284 334" stroke="#5B2D15" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M184 300 Q152 288 126 286 M186 312 Q150 310 122 312 M186 324 Q152 330 130 338 M328 300 Q360 288 386 286 M326 312 Q362 310 390 312 M326 324 Q360 330 382 338" stroke="#FFF8EC" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <!-- 星星 -->
+  <path d="M406 60 L424 102 L470 106 L436 136 L446 182 L406 158 L366 182 L376 136 L342 106 L388 102 Z" fill="url(#gold)" stroke="#B56412" stroke-width="8" stroke-linejoin="round"/>
+  <!-- 蝴蝶結 -->
+  <g transform="translate(158 186) rotate(-24)">
+    <path d="M0 0 Q-30 -22 -28 2 Q-28 24 0 0 Z M0 0 Q30 -22 28 2 Q28 24 0 0 Z" fill="#4FD1C5" stroke="#1E6E70" stroke-width="5"/>
+    <circle cx="0" cy="0" r="9" fill="#A8F0E4" stroke="#1E6E70" stroke-width="4"/>
+  </g>
+</svg>

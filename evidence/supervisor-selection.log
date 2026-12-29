@@ -1,0 +1,24 @@
+=== 開工前監督者選擇程式檢查 ===
+registry: /home/shenny/Works/ai-template/factory/supervisor-registry.md
+[PASS] registry_exists
+[PASS] factory_supervisor_selected
+[PASS] project_supervisor_selected
+factory_supervisor: `openrouter/particle-ai/particle-1:free`
+project_supervisor: `opencode/iceman-free`
+[PASS] supervisors_different_model factory=`openrouter/particle-ai/particle-1:free` project=`opencode/iceman-free`
+[PASS] supervisors_different_family factory_family=`openrouter project_family=iceman
+[PASS] factory_has_status_or_quota **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；已實際執行本專案 SDD 獨立審查（初評 78 分 → 複評 85 分，會話 `ses_d3e1eff13ffeyHvoD
+[PASS] project_has_status_or_quota **正常**：`SMOKE_OK 6*7=42`（`ses_d3e35fdb1ffe3vS3VcaDJLBVez`，cost 0）；角色確認回覆正常（`ses_d3e3492e4ffeKIjjKkGmG6qJ8P`，cost 0）。原任 `
+[PASS] factory_has_real_test_evidence
+[PASS] project_has_real_test_evidence
+[PASS] criteria_strongest_recorded
+[PASS] criteria_quota_recorded
+[PASS] criteria_stable_recorded
+[PASS] criteria_different_family_recorded
+[PASS] criteria_real_test_recorded
+[PASS] handover_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] handover_has_factory_supervisor
+[PASS] handover_has_project_supervisor
+[PASS] handover_has_selection_check
+---
+[PASS] 兩位監督者選擇檢查通過（已選定、不同家族、有實測/額度/穩定證據）。

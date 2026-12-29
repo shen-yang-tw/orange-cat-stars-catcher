@@ -1,0 +1,56 @@
+
+> orange-cat-stars-catch@1.0.0 scan
+> node scripts/security-scan.mjs
+
+[PASS] secrets_zero_hits scanned=20 hits=0
+[PASS] sast_zero_hits rules=7 hits=0
+[PASS] localstorage_contained:src/audio.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:src/engine.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:src/i18n.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:src/main.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:src/renderer.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:dist/src/audio.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:dist/src/engine.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:dist/src/i18n.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:dist/src/main.js 僅 storage.js 可存取 localStorage
+[PASS] localstorage_contained:dist/src/renderer.js 僅 storage.js 可存取 localStorage
+[PASS] html_no_inline_script
+[PASS] html_no_inline_event_handlers
+[PASS] html_no_inline_style_attr
+[PASS] html_no_iframe
+[PASS] html_no_object_embed
+[PASS] html_no_form
+[PASS] html_no_external_links
+[PASS] html_no_external_resources
+[PASS] html_no_forbidden_terms
+[PASS] csp_meta_present
+[PASS] csp_required_directives directives=10
+[PASS] csp_no_unsafe
+[PASS] csp_no_ignored_directives_in_meta meta 無效指令不放入，改以零嵌入補償並記錄 HANDOVER
+[PASS] js_no_external_url:src/audio.js
+[PASS] js_no_external_url:src/engine.js
+[PASS] js_no_external_url:src/i18n.js
+[PASS] js_no_external_url:src/main.js
+[PASS] js_no_external_url:src/renderer.js
+[PASS] js_no_external_url:src/storage.js
+[PASS] css_no_import:src/styles.css
+[PASS] css_no_external_url:src/styles.css
+[PASS] svg_no_external_url:icon.svg
+[PASS] svg_no_external_url:dist/icon.svg
+[PASS] js_no_external_url:dist/src/audio.js
+[PASS] js_no_external_url:dist/src/engine.js
+[PASS] js_no_external_url:dist/src/i18n.js
+[PASS] js_no_external_url:dist/src/main.js
+[PASS] js_no_external_url:dist/src/renderer.js
+[PASS] js_no_external_url:dist/src/storage.js
+[PASS] css_no_import:dist/src/styles.css
+[PASS] css_no_external_url:dist/src/styles.css
+[PASS] manifest_icons_local
+[PASS] manifest_no_external_start
+[PASS] sca_runtime_dependencies_zero runtime=0 dev=0
+[PASS] sca_dist_no_node_modules
+[PASS] sca_npm_ls_omit_dev_empty deps=0
+[PASS] sca_no_lockfile_external 零外部套件，無須下載供應鏈
+---
+security-scan: 49/49 checks passed; files=20
+[PASS] security scan passed (0 HIGH)

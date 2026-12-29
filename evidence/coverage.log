@@ -1,0 +1,73 @@
+
+> orange-cat-stars-catch@1.0.0 test:coverage
+> node scripts/coverage.mjs
+
+✔ A11Y-1 色票對比：一般文字 ≥4.5:1、大字與 UI 元件 ≥3:1 (2.133713ms)
+✔ A11Y-6 焦點可視樣式與 reduced-motion 規則存在 (0.488629ms)
+✔ CSP meta 與安全結構：完整生效指令、無 inline script/style/事件屬性 (0.743814ms)
+✔ HTML 無障礙結構：dialog 語意、aria 標籤、按鈕型別、hidden overlay、live region (0.576337ms)
+✔ mulberry32：固定 seed 可重現、值域 [0,1)、不同 seed 不同 (3.682496ms)
+✔ computeGeometry：390×844 與 1440×900 數值符合 SDD 附錄 A (0.409025ms)
+✔ comboMultiplier：每 4 顆升 1 倍，最高 ×5 (0.213493ms)
+✔ levelForCaught：每 12 顆升 1 級，最高 8 級 (1.060709ms)
+✔ spawnInterval：抖動範圍與 level 8 下限 0.36 (2.226732ms)
+✔ fallSpeed：線性成長、上限 430、各類倍率 (0.302604ms)
+✔ rollItemType：彩虹門檻、前 4 秒無烏雲、烏雲上限、愛心條件與冷卻 (0.465415ms)
+✔ makeItem：半徑、速度、x 邊界與 y 起始位置 (0.835749ms)
+✔ resolveCollision：命中帶邊界等值、上界外、下界外與橫向範圍 (1.505935ms)
+✔ 普通星接住：+10、+10、+10、+20（combo 4 起 ×2）與事件內容 (1.473032ms)
+✔ 計分倍率邊界：combo 8→×3、12→×4、16→×5、20 仍 ×5 (0.978773ms)
+✔ 彩虹星：接住時 combo+1、+50×倍率、caughtTotal+1、maxCombo 更新 (0.355637ms)
+✔ 漏接彩虹星／愛心與烏雲通過：不扣命、不動 combo 與 maxCombo (0.980864ms)
+✔ 漏接普通星：扣 1 命、combo=0、missed+1、事件 miss；maxCombo 保留 (0.356163ms)
+✔ 撞到烏雲：扣 1 命、combo=0、事件 cloudHit、無分數 (0.254694ms)
+✔ 愛心：缺命補 1 命不加分不動 combo／maxCombo；滿命注入僅 resolved 不發事件 (0.405831ms)
+✔ 第 3 次扣命 → ending 0.55 秒；期間不計分不扣命，結束才 over 並發 gameover (0.429999ms)
+✔ ending 於 hidden 時由主迴圈略過 updateGame，endingTimer 凍結（引擎不自行遞減） (0.189272ms)
+✔ 同幀排序：y 大者先、同 y 則 id 小者先；生命歸零即停止後續結算 (0.402132ms)
+✔ 防穿隧：最大速度 430×s（s=1.15）＋dt=0.05 仍至少一幀命中，且只結算一次 (0.304127ms)
+✔ 同一物件多幀停留命中帶僅結算一次 (0.261478ms)
+✔ catchY-10 上方未命中不扣命、不結算；catchY+26.01 才漏接 (0.327794ms)
+✔ 生成上限：同時最多 14 個未結算物件；有空位才補 (0.522938ms)
+✔ 升級：第 12 顆觸發 levelUp{level:2}；84 顆後維持 8 級且不再升級 (0.387172ms)
+✔ 固定 seed 生成序列可重現；不同 seed 不同；再開新局相同 seed 重置序列 (6.957327ms)
+✔ 愛心 18 秒冷卻整合：生成愛心後更新 lastHeartAt，18 秒內不再生成 (0.512475ms)
+✔ 暫停凍結：togglePause 後 updateGame 不改變任何計時、位置與事件；resumeGame 恢復 (0.589222ms)
+✔ dt 夾制：dt=5 秒只推進 0.05 秒；負值與 NaN 不推進 (0.205225ms)
+✔ 貓移動：setTargetX 夾制、平滑跟隨、收斂；nudgeTarget 鍵盤移動；暫停無效 (0.530474ms)
+✔ returnToReady 與 resizeGame：重設狀態、重新計算場地並夾制貓位置 (0.864518ms)
+✔ qualityStep：低於 50fps 連續 2 個窗口降粒子至 0.35；連續 3 秒 ≥58fps 恢復 (0.94472ms)
+✔ 事件生命週期：每幀清空、舊事件陣列不被改動、paused/ready/over 無事件、startGame 清空 (0.601832ms)
+✔ STRINGS：支系與必要鍵齊全，全部為非空字串 (2.71235ms)
+✔ t：插值純文字、不解析 HTML，缺鍵回退與回傳鍵名 (0.640715ms)
+✔ resolveLocale：?lang= 僅接受支援語系，zh 開頭用 zh-TW，其餘回退 zh-TW (0.389788ms)
+✔ sanitizeBest：非法與邊界值安全夾制 (1.436489ms)
+✔ parseMuted：只有 1／true 視為靜音 (0.184777ms)
+✔ createSafeStorage：正常讀寫、損毀資料回預設、最高分夾制 (0.585564ms)
+✔ createSafeStorage：getItem／setItem 丟例外時降級記憶體 fallback 不崩潰 (0.26809ms)
+✔ createSafeStorage：沒有 provider 時使用記憶體 fallback (0.170702ms)
+ℹ tests 44
+ℹ suites 0
+ℹ pass 44
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.518164
+ℹ start of coverage report
+ℹ ------------------------------------------------------------
+ℹ file        | line % | branch % | funcs % | uncovered lines
+ℹ ------------------------------------------------------------
+ℹ src         |        |          |         | 
+ℹ  engine.js  | 100.00 |    89.36 |  100.00 | 
+ℹ  i18n.js    |  97.75 |    96.00 |  100.00 | 63-64
+ℹ  storage.js |  92.31 |   100.00 |   90.91 | 24-30
+ℹ ------------------------------------------------------------
+ℹ all files   |  98.77 |    92.04 |   98.00 | 
+ℹ ------------------------------------------------------------
+ℹ end of coverage report
+--- engine.js coverage ---
+lines: 550/550 = 100.00% (門檻 ≥90%)
+branches: 126/141 = 89.36% (門檻 ≥85%)
+functions: 35/35 = 100.00%
+[PASS] 測試與 engine.js 覆蓋率門檻通過

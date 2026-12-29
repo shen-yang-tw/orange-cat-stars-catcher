@@ -1,0 +1,22 @@
+{
+  "name": "orange-cat-stars-catch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "橘貓接星星 — 打開就能玩的手機網頁小遊戲（零執行期相依）",
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:coverage": "node scripts/coverage.mjs",
+    "scan": "node scripts/security-scan.mjs",
+    "build": "node scripts/build.mjs",
+    "e2e": "node scripts/e2e.mjs",
+    "serve": "python3 -m http.server 8765 --bind 0.0.0.0 --directory dist",
+    "ci": "npm run lint && npm run test:coverage && npm run scan && npm run build && npm run e2e"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

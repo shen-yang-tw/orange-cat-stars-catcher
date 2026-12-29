@@ -1,0 +1,116 @@
+
+> orange-cat-stars-catch@1.0.0 e2e
+> node scripts/e2e.mjs
+
+E2E base: http://127.0.0.1:8765
+[PASS] mobile:initial_ready
+[PASS] mobile:audio_not_initialized_before_gesture contexts=0 unlocked=false
+[PASS] mobile:viewport_390x844 {"width":390,"height":844,"dpr":1}
+[PASS] mobile:lang_zh_hant
+[PASS] mobile:hud_hidden_on_start
+[PASS] mobile-start:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+[PASS] mobile-start:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+[PASS] mobile-start:card_inside_viewport card=14,26→376,545 viewport=390x844
+[PASS] mobile-start:card_no_internal_overflow scroll=360x517 client=360x517
+[PASS] mobile-start:touch_targets_ge_44 buttons=2 min=44.0x44.0
+[PASS] mobile-start:no_forbidden_terms
+[PASS] mobile:start_title_visible h1=橘貓接星星
+[PASS] mobile-start:focus_trap focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound
+[PASS] mobile:start_by_real_touch
+[PASS] mobile:audio_unlocked_once contexts=1 unlocked=true
+[PASS] mobile:hud_visible_after_start
+[PASS] mobile:hint_visible_at_start
+[PASS] mobile:touch_catch_and_score caught=2 score=20 combo=2 mode=drag
+[PASS] mobile:hud_score_matches_state
+[PASS] mobile:hint_hidden_after_drag
+[PASS] mobile:pause_overlay_shown lives=3 score=20
+[PASS] mobile:pause_hud_inert
+[PASS] mobile-pause:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+[PASS] mobile-pause:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+[PASS] mobile-pause:card_inside_viewport card=14,234→376,610 viewport=390x844
+[PASS] mobile-pause:card_no_internal_overflow scroll=360x373 client=360x373
+[PASS] mobile-pause:touch_targets_ge_44 buttons=6 min=44.0x44.0
+[PASS] mobile-pause:no_forbidden_terms
+[PASS] mobile-pause:focus_trap focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn
+[PASS] mobile:pause_freezes_elapsed_and_cat elapsed 6.3164→6.3164
+[PASS] mobile:lifecycle_single_raf_listeners_audio raf=1 listeners=1 audio=1
+[PASS] mobile:resume_continues elapsed=6.616
+[PASS] mobile:gameover_reached state=over lives=0 elapsed=8.73
+[PASS] mobile:gameover_focus_replay
+[PASS] mobile-gameover:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+[PASS] mobile-gameover:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+[PASS] mobile-gameover:card_inside_viewport card=14,185→376,659 viewport=390x844
+[PASS] mobile-gameover:card_no_internal_overflow scroll=360x472 client=360x472
+[PASS] mobile-gameover:touch_targets_ge_44 buttons=4 min=44.0x44.0
+[PASS] mobile-gameover:no_forbidden_terms
+[PASS] mobile:result_stats_match score=20 caught=2 combo=2 level=1
+[PASS] mobile:new_record_and_storage score=20 best=20 stored=20 badgeHidden=false
+[PASS] mobile:live_region_announces_gameover 遊戲結束，本局 20 分，新紀錄！
+[PASS] mobile-gameover:focus_trap focusables=2 seq=overHomeBtn>replayBtn>overHomeBtn
+[PASS] mobile:replay_resets_state elapsed=0.167
+[PASS] mobile:replay_lifecycle_reset raf=1 listeners=1 audio=1 particles=0
+[PASS] mobile:home_returns_to_start
+[PASS] mobile:start_best_updated
+[PASS] mobile-home-again:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+[PASS] mobile-home-again:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+[PASS] mobile-home-again:card_inside_viewport card=14,26→376,545 viewport=390x844
+[PASS] mobile-home-again:card_no_internal_overflow scroll=360x517 client=360x517
+[PASS] mobile-home-again:touch_targets_ge_44 buttons=2 min=44.0x44.0
+[PASS] mobile-home-again:no_forbidden_terms
+[PASS] mobile:best_persists_after_reload best=20
+[PASS] mobile:audio_resets_on_new_page
+[PASS] mobile:performance_soft_gate avgFps=60.12 p95=16.7ms worst=16.8ms frames=300 attempts=1
+[PASS] mobile:network_same_origin requests=33 external=
+[PASS] mobile:no_mixed_content mixed=0
+[PASS] mobile:no_http_errors
+[PASS] mobile:no_network_failures
+[PASS] mobile:zero_console_errors
+[PASS] mobile:performance_resources_same_origin resources=10 external=0
+[PASS] desktop:initial_ready
+[PASS] desktop:viewport_1440x900 {"width":1440,"height":900,"dpr":1}
+[PASS] desktop:audio_not_initialized_before_gesture
+[PASS] desktop-start:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+[PASS] desktop-start:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+[PASS] desktop-start:card_inside_viewport card=494,26→946,572 viewport=1440x900
+[PASS] desktop-start:card_no_internal_overflow scroll=450x544 client=450x544
+[PASS] desktop-start:touch_targets_ge_44 buttons=2 min=44.0x44.0
+[PASS] desktop-start:no_forbidden_terms
+[PASS] desktop:start_title_visible card=452x546
+[PASS] desktop-start:focus_trap focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound
+[PASS] desktop:start_by_real_mouse contexts=1 unlocked=true
+[PASS] desktop:play_catch_and_score caught=1 score=10 combo=1
+[PASS] desktop:hud_score_matches_state
+[PASS] desktop:hint_hidden_after_mouse
+[PASS] desktop:performance_soft_gate avgFps=60.11 p95=16.8ms worst=16.8ms frames=300 attempts=1
+[PASS] desktop-pause:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+[PASS] desktop-pause:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+[PASS] desktop-pause:card_inside_viewport card=520,256→920,644 viewport=1440x900
+[PASS] desktop-pause:card_no_internal_overflow scroll=398x387 client=398x387
+[PASS] desktop-pause:touch_targets_ge_44 buttons=6 min=44.0x44.0
+[PASS] desktop-pause:no_forbidden_terms
+[PASS] desktop-pause:focus_trap focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn
+[PASS] desktop:pause_freezes_elapsed elapsed 5.9997→5.9997
+[PASS] desktop:pause_hud_inert
+[PASS] desktop:keyboard_arrows_move_cat targetX 575→424→743
+[PASS] desktop:home_returns_to_start
+[PASS] desktop:start_best_updated
+[PASS] desktop-home-again:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+[PASS] desktop-home-again:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+[PASS] desktop-home-again:card_inside_viewport card=494,26→946,572 viewport=1440x900
+[PASS] desktop-home-again:card_no_internal_overflow scroll=450x544 client=450x544
+[PASS] desktop-home-again:touch_targets_ge_44 buttons=2 min=44.0x44.0
+[PASS] desktop-home-again:no_forbidden_terms
+[PASS] desktop:production_has_no_debug_hook
+[PASS] desktop:production_playable_without_debug
+[PASS] desktop:production_pause_overlay
+[PASS] desktop:network_same_origin requests=23 external=
+[PASS] desktop:no_mixed_content mixed=0
+[PASS] desktop:no_http_errors
+[PASS] desktop:no_network_failures
+[PASS] desktop:zero_console_errors
+[PASS] desktop:performance_resources_same_origin resources=10 external=0
+[PASS] sizes:index_le_40kb index=10423
+[PASS] sizes:dist_total_le_250kb total=168526
+---
+E2E: 108/108 checks passed; screenshots=7
+[PASS] E2E passed

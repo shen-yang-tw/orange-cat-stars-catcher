@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-29T13:19:55.421Z",
+  "chrome": "/usr/bin/google-chrome",
+  "node": "v24.22.1",
+  "samples": {
+    "mobile": {
+      "frames": 300,
+      "durationMs": 4990,
+      "avgFps": 60.12,
+      "p95FrameMs": 16.7,
+      "worstFrameMs": 16.8,
+      "particleScale": 1,
+      "attempt": 1,
+      "viewport": "390x844",
+      "dpr": 2,
+      "softGate": {
+        "minAvgFps": 45,
+        "maxWorstFrameMs": 250
+      }
+    },
+    "desktop": {
+      "frames": 300,
+      "durationMs": 4991,
+      "avgFps": 60.11,
+      "p95FrameMs": 16.8,
+      "worstFrameMs": 16.8,
+      "particleScale": 1,
+      "attempt": 1,
+      "viewport": "1440x900",
+      "dpr": 1,
+      "softGate": {
+        "minAvgFps": 45,
+        "maxWorstFrameMs": 250
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "generatedAt": "2026-12-29T13:19:19.452Z",
+  "filesScanned": 20,
+  "rules": 49,
+  "findings": [],
+  "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+}

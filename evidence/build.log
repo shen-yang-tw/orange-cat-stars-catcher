@@ -1,0 +1,40 @@
+
+> orange-cat-stars-catch@1.0.0 build
+> node scripts/build.mjs
+
+[PASS] hygiene:.nojekyll 0 bytes
+[PASS] hygiene:icon.svg 4023 bytes
+[PASS] hygiene:icons/apple-touch-icon.png 8565 bytes
+[PASS] hygiene:icons/icon-192.png 8159 bytes
+[PASS] hygiene:icons/icon-512.png 21038 bytes
+[PASS] hygiene:index.html 10423 bytes
+[PASS] hygiene:manifest.webmanifest 828 bytes
+[PASS] hygiene:src/audio.js 5175 bytes
+[PASS] hygiene:src/engine.js 16066 bytes
+[PASS] hygiene:src/i18n.js 3650 bytes
+[PASS] hygiene:src/main.js 18727 bytes
+[PASS] hygiene:src/renderer.js 49904 bytes
+[PASS] hygiene:src/storage.js 2259 bytes
+[PASS] hygiene:src/styles.css 19709 bytes
+[PASS] index_size_budget bytes=10423 limit=40000
+[PASS] dist_total_budget bytes=168526 limit=250000
+[PASS] dist_has_no_node_modules
+[PASS] dist_has_no_source_maps
+[PASS] dist_has_no_tests
+--- dist listing ---
+      0  .nojekyll
+   4023  icon.svg
+   8565  icons/apple-touch-icon.png
+   8159  icons/icon-192.png
+  21038  icons/icon-512.png
+  10423  index.html
+    828  manifest.webmanifest
+   5175  src/audio.js
+  16066  src/engine.js
+   3650  src/i18n.js
+  18727  src/main.js
+  49904  src/renderer.js
+   2259  src/storage.js
+  19709  src/styles.css
+total: 168526 bytes (164.6 KB)
+[PASS] build completed and budgets passed

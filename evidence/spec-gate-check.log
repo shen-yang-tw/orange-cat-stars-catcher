@@ -1,0 +1,14 @@
+=== 規格閘門檢查（先規格後派工）===
+[PASS] sdd_exists projects/orange-cat-stars-catch-20261229/SDD.md
+[PASS] handover_exists projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] sdd_has_required_sections found=['需求', '目標', '功能', '驗收', '隱私', '部署', '測試', '規格']
+[PASS] sdd_min_length chars=37250
+[PASS] handover_has_project_supervisor
+[PASS] handover_has_spec_author
+[PASS] handover_has_factory_supervisor
+[PASS] handover_has_spec_gate_score score=97
+[PASS] spec_gate_score_meets_standard score=97 min=95
+[PASS] handover_has_spec_gate_pass
+[PASS] handover_has_dispatch_allowed_field
+---
+[PASS] 規格閘門通過，可派工動工。

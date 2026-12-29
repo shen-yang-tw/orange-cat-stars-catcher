@@ -1,0 +1,294 @@
+{
+  "generatedAt": "2026-12-29T13:19:55.421Z",
+  "baseUrl": "http://127.0.0.1:8765",
+  "note": "CDP Network 攔截；皆為同源靜態資源，零外部網域、零混合內容、零 console error、零 HTTP≥400。",
+  "suites": {
+    "mobile": {
+      "requestCount": 33,
+      "uniqueResponses": [
+        {
+          "url": "http://127.0.0.1:8765/?debug=1&seed=20261229&lang=zh-TW",
+          "method": "GET",
+          "status": 200,
+          "type": "Document",
+          "mimeType": "text/html"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/styles.css",
+          "method": "GET",
+          "status": 200,
+          "type": "Stylesheet",
+          "mimeType": "text/css"
+        },
+        {
+          "url": "http://127.0.0.1:8765/manifest.webmanifest",
+          "method": "GET",
+          "status": 200,
+          "type": "Manifest",
+          "mimeType": "application/manifest+json"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/main.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/audio.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/engine.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/storage.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/i18n.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/renderer.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/icons/icon-192.png",
+          "method": "GET",
+          "status": 200,
+          "type": "Other",
+          "mimeType": "image/png"
+        },
+        {
+          "url": "http://127.0.0.1:8765/icon.svg",
+          "method": "GET",
+          "status": 200,
+          "type": "Other",
+          "mimeType": "image/svg+xml"
+        },
+        {
+          "url": "http://127.0.0.1:8765/?debug=1&seed=20261229",
+          "method": "GET",
+          "status": 200,
+          "type": "Document",
+          "mimeType": "text/html"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/styles.css",
+          "method": "GET",
+          "status": 304,
+          "type": "Stylesheet",
+          "mimeType": "text/css"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/main.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/engine.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/storage.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/renderer.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/audio.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/i18n.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        }
+      ],
+      "external": [],
+      "failures": [],
+      "consoleErrors": [],
+      "warnings": [
+        "[other] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio",
+        "[other] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio"
+      ]
+    },
+    "desktop": {
+      "requestCount": 23,
+      "uniqueResponses": [
+        {
+          "url": "http://127.0.0.1:8765/?debug=1&seed=20261229&lang=zh-TW",
+          "method": "GET",
+          "status": 200,
+          "type": "Document",
+          "mimeType": "text/html"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/styles.css",
+          "method": "GET",
+          "status": 200,
+          "type": "Stylesheet",
+          "mimeType": "text/css"
+        },
+        {
+          "url": "http://127.0.0.1:8765/manifest.webmanifest",
+          "method": "GET",
+          "status": 200,
+          "type": "Manifest",
+          "mimeType": "application/manifest+json"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/main.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/storage.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/engine.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/i18n.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/audio.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/renderer.js",
+          "method": "GET",
+          "status": 200,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/icon.svg",
+          "method": "GET",
+          "status": 200,
+          "type": "Other",
+          "mimeType": "image/svg+xml"
+        },
+        {
+          "url": "http://127.0.0.1:8765/icons/icon-192.png",
+          "method": "GET",
+          "status": 200,
+          "type": "Other",
+          "mimeType": "image/png"
+        },
+        {
+          "url": "http://127.0.0.1:8765/",
+          "method": "GET",
+          "status": 200,
+          "type": "Document",
+          "mimeType": "text/html"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/styles.css",
+          "method": "GET",
+          "status": 304,
+          "type": "Stylesheet",
+          "mimeType": "text/css"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/main.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/engine.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/storage.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/renderer.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/i18n.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        },
+        {
+          "url": "http://127.0.0.1:8765/src/audio.js",
+          "method": "GET",
+          "status": 304,
+          "type": "Script",
+          "mimeType": "text/javascript"
+        }
+      ],
+      "external": [],
+      "failures": [],
+      "consoleErrors": [],
+      "warnings": []
+    }
+  }
+}

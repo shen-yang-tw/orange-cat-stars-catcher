@@ -1,0 +1,13 @@
+# 橘貓接星星 SDD v1.1 複評摘要（原稿 22,850 字）
+- v1.1 新增附錄 A 回應前次 78 分所有要求；T1 公開、L2、門檻 93；無個資/帳號/金流/追蹤，localStorage 僅存最高分與靜音。
+- 技術：原生 HTML/CSS/JS ES Modules + Canvas 2D + Web Audio 合成；無框架、外部套件/CDN/字型/圖片；Node 內建測試；GitHub Actions verify（lint/測試/弱掃/建置/大小預算）→deploy GitHub Pages（repo shen-yang-tw/orange-cat-stars-catcher），dist/ 輸出。
+- 玩法：手指拖曳（桌機滑鼠、鍵盤←→/AD）移動提籃橘貓接星避烏雲；普通星+10、彩虹星+50且不斷連擊；愛心缺命補1命、滿命+20不動連擊；漏接普通星或撞烏雲扣1命、連擊0；彩虹/愛心/烏雲漏接不扣命；生命3，第3次扣命進0.55秒收尾結算。HUD 分數/最高分/3愛心/連擊倍率/夜晚等級/暫停/音效；開始、暫停（P/Esc/切分頁自動）、結算（再玩一次/回首頁）；首次互動才初始化 Web Audio；prefers-reduced-motion。
+- 亂數生成（附錄A）：mulberry32(seed) 可注入，預設 crypto.getRandomValues，測試 seed=20261229，engine 不呼叫 Math.random。間隔=max(0.36, 0.86-0.055*(level-1))*rand(0.82,1.18)；level=min(8,1+floor(caughtTotal/12))；速度=min(430,185+28*(level-1))*s（彩虹×0.85、愛心×0.80、烏雲×0.90）；最多14個未結算物件；elapsed<4秒無烏雲，之後烏雲=min(0.20,0.13+0.01*(level-1))、彩虹=0.06、愛心=0.025（僅 life<3 且距上次≥18秒），其餘普通；roll 順序彩虹→烏雲→愛心→普通；半徑×s：普通17/彩虹22/愛心17/烏雲27；x∈[field.x+r+18, field.x+fieldW-r-18]，y=-r-12。
+- 場地碰撞（附錄A）：fieldW=min(W,720)，field.x=(W-fieldW)/2；s=clamp(fieldW/390,0.90,1.15)；floorY=H-max(18,safeBottom+10)；catchY=floorY-78*s；basketHalf=52*s；貓中心∈[field.x+56*s, field.x+fieldW-56*s]；x+=(targetX-x)*min(1,dt*18)，鍵盤目標速度520*s px/s。每幀未 resolved 物件依 y 大到小、id 小到大排序；命中 catchY-10≤y≤catchY+26 且 |x-cat.x|≤basketHalf+r*0.35；中心 y>catchY+26 未 resolved：普通星漏接扣命/連擊0/missed+1，彩虹/愛心/烏雲 resolved 不扣命；同幀逐筆不重複結算。
+- 計分：普通星 combo+1 後 mult=min(5,1+floor(combo/4))，+10*mult；彩虹 combo+1 後 +50*mult；maxCombo 更新；漏接/撞雲 combo=0；每接12顆升1級。
+- 模組：engine（純邏輯不碰 DOM）、renderer、audio、storage、i18n、main 單向相依。效能：可互動<1.5s、index≤40KB、總量≤250KB、60fps 目標；Chrome CDP 量 domContentLoaded/load 與連續5秒 rAF 平均 FPS；連續2個1秒窗口<50fps 降粒子至0.35倍，連續3秒≥58fps 恢復。
+- 儲存：key orangeCatStars.best.v1 / orangeCatStars.muted.v1；parse 失敗回預設，最高分 clamp 0..999999，讀寫例外用記憶體 fallback 不崩潰、不顯示技術錯誤。
+- 版面：390×844 手機優先、1440×900 桌機全幅；場地寬上限720px；安全區；不可裁切/溢出/遮擋；按鈕≥44×44px；鍵盤可操作、可見焦點、aria；繁中台灣用語無禁用詞。
+- 安全：T1；CSP default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'；建置檢查無 inline script/on* 屬性/style 屬性/外部 http(s) 資源；不用 innerHTML 插入外部資料、不用 eval；無追蹤。
+- 測試矩陣（附件A.6 共12案）：combo 0→1 x1、3→4 x2、7→8 x3、15→16 x5、19→20仍x5；普通+10/+20；彩虹+50×倍率不斷連擊；愛心缺命補/滿命+20；漏接普通星扣命連擊0；撞雲扣命；第3次扣命 lives=0 結算；elapsed<4 無烏雲；固定 seed 重現；localStorage 'abc'/'-5'/超上限/丟例外安全降級。另 SAST/密鑰/外部資源/CSP 掃描、Chrome 雙尺寸截圖、console 無致命錯誤、無水平溢出、實際遊玩得分/暫停/重開/結束、Pages HTTP 200、零技術30秒測試。
+- CI/CD：verify 失敗不得 deploy；deploy needs verify 且僅 main；PR 只 verify；回滾用前一成功 commit 重跑或 revert 後 push，留 SHA/人/時間/原因；禁止手動上傳未驗證產物。

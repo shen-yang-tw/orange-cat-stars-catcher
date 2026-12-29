@@ -1,0 +1,68 @@
+{
+  "builtAt": "2026-12-29T13:19:19.630Z",
+  "files": [
+    {
+      "file": ".nojekyll",
+      "bytes": 0
+    },
+    {
+      "file": "icon.svg",
+      "bytes": 4023
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "bytes": 8565
+    },
+    {
+      "file": "icons/icon-192.png",
+      "bytes": 8159
+    },
+    {
+      "file": "icons/icon-512.png",
+      "bytes": 21038
+    },
+    {
+      "file": "index.html",
+      "bytes": 10423
+    },
+    {
+      "file": "manifest.webmanifest",
+      "bytes": 828
+    },
+    {
+      "file": "src/audio.js",
+      "bytes": 5175
+    },
+    {
+      "file": "src/engine.js",
+      "bytes": 16066
+    },
+    {
+      "file": "src/i18n.js",
+      "bytes": 3650
+    },
+    {
+      "file": "src/main.js",
+      "bytes": 18727
+    },
+    {
+      "file": "src/renderer.js",
+      "bytes": 49904
+    },
+    {
+      "file": "src/storage.js",
+      "bytes": 2259
+    },
+    {
+      "file": "src/styles.css",
+      "bytes": 19709
+    }
+  ],
+  "totalBytes": 168526,
+  "indexBytes": 10423,
+  "limits": {
+    "indexBytes": 40000,
+    "totalBytes": 250000
+  },
+  "result": "PASS"
+}

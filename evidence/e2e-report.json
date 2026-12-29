@@ -1,0 +1,612 @@
+{
+  "generatedAt": "2026-12-29T13:19:55.421Z",
+  "baseUrl": "http://127.0.0.1:8765",
+  "chrome": "/usr/bin/google-chrome",
+  "node": "v24.22.1",
+  "total": 108,
+  "passed": 108,
+  "failed": [],
+  "results": [
+    {
+      "name": "mobile:initial_ready",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:audio_not_initialized_before_gesture",
+      "pass": true,
+      "detail": "contexts=0 unlocked=false"
+    },
+    {
+      "name": "mobile:viewport_390x844",
+      "pass": true,
+      "detail": "{\"width\":390,\"height\":844,\"dpr\":1}"
+    },
+    {
+      "name": "mobile:lang_zh_hant",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:hud_hidden_on_start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile-start:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=390/390 innerWidth=390"
+    },
+    {
+      "name": "mobile-start:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=844/844 innerHeight=844"
+    },
+    {
+      "name": "mobile-start:card_inside_viewport",
+      "pass": true,
+      "detail": "card=14,26→376,545 viewport=390x844"
+    },
+    {
+      "name": "mobile-start:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=360x517 client=360x517"
+    },
+    {
+      "name": "mobile-start:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=2 min=44.0x44.0"
+    },
+    {
+      "name": "mobile-start:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:start_title_visible",
+      "pass": true,
+      "detail": "h1=橘貓接星星"
+    },
+    {
+      "name": "mobile-start:focus_trap",
+      "pass": true,
+      "detail": "focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound"
+    },
+    {
+      "name": "mobile:start_by_real_touch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:audio_unlocked_once",
+      "pass": true,
+      "detail": "contexts=1 unlocked=true"
+    },
+    {
+      "name": "mobile:hud_visible_after_start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:hint_visible_at_start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:touch_catch_and_score",
+      "pass": true,
+      "detail": "caught=2 score=20 combo=2 mode=drag"
+    },
+    {
+      "name": "mobile:hud_score_matches_state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:hint_hidden_after_drag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:pause_overlay_shown",
+      "pass": true,
+      "detail": "lives=3 score=20"
+    },
+    {
+      "name": "mobile:pause_hud_inert",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile-pause:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=390/390 innerWidth=390"
+    },
+    {
+      "name": "mobile-pause:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=844/844 innerHeight=844"
+    },
+    {
+      "name": "mobile-pause:card_inside_viewport",
+      "pass": true,
+      "detail": "card=14,234→376,610 viewport=390x844"
+    },
+    {
+      "name": "mobile-pause:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=360x373 client=360x373"
+    },
+    {
+      "name": "mobile-pause:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=6 min=44.0x44.0"
+    },
+    {
+      "name": "mobile-pause:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile-pause:focus_trap",
+      "pass": true,
+      "detail": "focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn"
+    },
+    {
+      "name": "mobile:pause_freezes_elapsed_and_cat",
+      "pass": true,
+      "detail": "elapsed 6.3164→6.3164"
+    },
+    {
+      "name": "mobile:lifecycle_single_raf_listeners_audio",
+      "pass": true,
+      "detail": "raf=1 listeners=1 audio=1"
+    },
+    {
+      "name": "mobile:resume_continues",
+      "pass": true,
+      "detail": "elapsed=6.616"
+    },
+    {
+      "name": "mobile:gameover_reached",
+      "pass": true,
+      "detail": "state=over lives=0 elapsed=8.73"
+    },
+    {
+      "name": "mobile:gameover_focus_replay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile-gameover:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=390/390 innerWidth=390"
+    },
+    {
+      "name": "mobile-gameover:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=844/844 innerHeight=844"
+    },
+    {
+      "name": "mobile-gameover:card_inside_viewport",
+      "pass": true,
+      "detail": "card=14,185→376,659 viewport=390x844"
+    },
+    {
+      "name": "mobile-gameover:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=360x472 client=360x472"
+    },
+    {
+      "name": "mobile-gameover:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=4 min=44.0x44.0"
+    },
+    {
+      "name": "mobile-gameover:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:result_stats_match",
+      "pass": true,
+      "detail": "score=20 caught=2 combo=2 level=1"
+    },
+    {
+      "name": "mobile:new_record_and_storage",
+      "pass": true,
+      "detail": "score=20 best=20 stored=20 badgeHidden=false"
+    },
+    {
+      "name": "mobile:live_region_announces_gameover",
+      "pass": true,
+      "detail": "遊戲結束，本局 20 分，新紀錄！"
+    },
+    {
+      "name": "mobile-gameover:focus_trap",
+      "pass": true,
+      "detail": "focusables=2 seq=overHomeBtn>replayBtn>overHomeBtn"
+    },
+    {
+      "name": "mobile:replay_resets_state",
+      "pass": true,
+      "detail": "elapsed=0.167"
+    },
+    {
+      "name": "mobile:replay_lifecycle_reset",
+      "pass": true,
+      "detail": "raf=1 listeners=1 audio=1 particles=0"
+    },
+    {
+      "name": "mobile:home_returns_to_start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:start_best_updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile-home-again:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=390/390 innerWidth=390"
+    },
+    {
+      "name": "mobile-home-again:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=844/844 innerHeight=844"
+    },
+    {
+      "name": "mobile-home-again:card_inside_viewport",
+      "pass": true,
+      "detail": "card=14,26→376,545 viewport=390x844"
+    },
+    {
+      "name": "mobile-home-again:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=360x517 client=360x517"
+    },
+    {
+      "name": "mobile-home-again:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=2 min=44.0x44.0"
+    },
+    {
+      "name": "mobile-home-again:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:best_persists_after_reload",
+      "pass": true,
+      "detail": "best=20"
+    },
+    {
+      "name": "mobile:audio_resets_on_new_page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:performance_soft_gate",
+      "pass": true,
+      "detail": "avgFps=60.12 p95=16.7ms worst=16.8ms frames=300 attempts=1"
+    },
+    {
+      "name": "mobile:network_same_origin",
+      "pass": true,
+      "detail": "requests=33 external="
+    },
+    {
+      "name": "mobile:no_mixed_content",
+      "pass": true,
+      "detail": "mixed=0"
+    },
+    {
+      "name": "mobile:no_http_errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:no_network_failures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:zero_console_errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile:performance_resources_same_origin",
+      "pass": true,
+      "detail": "resources=10 external=0"
+    },
+    {
+      "name": "desktop:initial_ready",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:viewport_1440x900",
+      "pass": true,
+      "detail": "{\"width\":1440,\"height\":900,\"dpr\":1}"
+    },
+    {
+      "name": "desktop:audio_not_initialized_before_gesture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-start:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=1440/1440 innerWidth=1440"
+    },
+    {
+      "name": "desktop-start:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=900/900 innerHeight=900"
+    },
+    {
+      "name": "desktop-start:card_inside_viewport",
+      "pass": true,
+      "detail": "card=494,26→946,572 viewport=1440x900"
+    },
+    {
+      "name": "desktop-start:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=450x544 client=450x544"
+    },
+    {
+      "name": "desktop-start:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=2 min=44.0x44.0"
+    },
+    {
+      "name": "desktop-start:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:start_title_visible",
+      "pass": true,
+      "detail": "card=452x546"
+    },
+    {
+      "name": "desktop-start:focus_trap",
+      "pass": true,
+      "detail": "focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound"
+    },
+    {
+      "name": "desktop:start_by_real_mouse",
+      "pass": true,
+      "detail": "contexts=1 unlocked=true"
+    },
+    {
+      "name": "desktop:play_catch_and_score",
+      "pass": true,
+      "detail": "caught=1 score=10 combo=1"
+    },
+    {
+      "name": "desktop:hud_score_matches_state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:hint_hidden_after_mouse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:performance_soft_gate",
+      "pass": true,
+      "detail": "avgFps=60.11 p95=16.8ms worst=16.8ms frames=300 attempts=1"
+    },
+    {
+      "name": "desktop-pause:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=1440/1440 innerWidth=1440"
+    },
+    {
+      "name": "desktop-pause:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=900/900 innerHeight=900"
+    },
+    {
+      "name": "desktop-pause:card_inside_viewport",
+      "pass": true,
+      "detail": "card=520,256→920,644 viewport=1440x900"
+    },
+    {
+      "name": "desktop-pause:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=398x387 client=398x387"
+    },
+    {
+      "name": "desktop-pause:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=6 min=44.0x44.0"
+    },
+    {
+      "name": "desktop-pause:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-pause:focus_trap",
+      "pass": true,
+      "detail": "focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn"
+    },
+    {
+      "name": "desktop:pause_freezes_elapsed",
+      "pass": true,
+      "detail": "elapsed 5.9997→5.9997"
+    },
+    {
+      "name": "desktop:pause_hud_inert",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:keyboard_arrows_move_cat",
+      "pass": true,
+      "detail": "targetX 575→424→743"
+    },
+    {
+      "name": "desktop:home_returns_to_start",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:start_best_updated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop-home-again:no_horizontal_overflow",
+      "pass": true,
+      "detail": "scrollWidth=1440/1440 innerWidth=1440"
+    },
+    {
+      "name": "desktop-home-again:no_vertical_overflow",
+      "pass": true,
+      "detail": "scrollHeight=900/900 innerHeight=900"
+    },
+    {
+      "name": "desktop-home-again:card_inside_viewport",
+      "pass": true,
+      "detail": "card=494,26→946,572 viewport=1440x900"
+    },
+    {
+      "name": "desktop-home-again:card_no_internal_overflow",
+      "pass": true,
+      "detail": "scroll=450x544 client=450x544"
+    },
+    {
+      "name": "desktop-home-again:touch_targets_ge_44",
+      "pass": true,
+      "detail": "buttons=2 min=44.0x44.0"
+    },
+    {
+      "name": "desktop-home-again:no_forbidden_terms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:production_has_no_debug_hook",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:production_playable_without_debug",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:production_pause_overlay",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:network_same_origin",
+      "pass": true,
+      "detail": "requests=23 external="
+    },
+    {
+      "name": "desktop:no_mixed_content",
+      "pass": true,
+      "detail": "mixed=0"
+    },
+    {
+      "name": "desktop:no_http_errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:no_network_failures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:zero_console_errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop:performance_resources_same_origin",
+      "pass": true,
+      "detail": "resources=10 external=0"
+    },
+    {
+      "name": "sizes:index_le_40kb",
+      "pass": true,
+      "detail": "index=10423"
+    },
+    {
+      "name": "sizes:dist_total_le_250kb",
+      "pass": true,
+      "detail": "total=168526"
+    }
+  ],
+  "screenshots": [
+    "screenshots/mobile-390x844-start.png",
+    "screenshots/mobile-390x844-play.png",
+    "screenshots/mobile-390x844-pause.png",
+    "screenshots/mobile-390x844-gameover.png",
+    "screenshots/desktop-1440x900-start.png",
+    "screenshots/desktop-1440x900-play.png",
+    "screenshots/desktop-1440x900-pause.png"
+  ],
+  "performance": {
+    "mobile": {
+      "frames": 300,
+      "durationMs": 4990,
+      "avgFps": 60.12,
+      "p95FrameMs": 16.7,
+      "worstFrameMs": 16.8,
+      "particleScale": 1,
+      "attempt": 1,
+      "viewport": "390x844",
+      "dpr": 2,
+      "softGate": {
+        "minAvgFps": 45,
+        "maxWorstFrameMs": 250
+      }
+    },
+    "desktop": {
+      "frames": 300,
+      "durationMs": 4991,
+      "avgFps": 60.11,
+      "p95FrameMs": 16.8,
+      "worstFrameMs": 16.8,
+      "particleScale": 1,
+      "attempt": 1,
+      "viewport": "1440x900",
+      "dpr": 1,
+      "softGate": {
+        "minAvgFps": 45,
+        "maxWorstFrameMs": 250
+      }
+    }
+  },
+  "sizes": {
+    "indexBytes": 10423,
+    "totalBytes": 168526
+  },
+  "networkSummary": {
+    "mobile": {
+      "requestCount": 33,
+      "uniqueCount": 19,
+      "external": [],
+      "failures": 0,
+      "consoleErrors": 0
+    },
+    "desktop": {
+      "requestCount": 23,
+      "uniqueCount": 19,
+      "external": [],
+      "failures": 0,
+      "consoleErrors": 0
+    }
+  }
+}

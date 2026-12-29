@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>橘貓接星星｜手機小遊戲</title>
+  <meta name="description" content="橘貓接星星：打開就能玩的手機網頁小遊戲。拖曳提著籃子的橘貓，接住掉下來的星星、避開烏雲，一起點亮今晚的夜空。">
+  <meta name="theme-color" content="#0B1026">
+  <meta name="color-scheme" content="dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div id="app" class="app" data-state="ready">
+    <canvas id="game" class="game-canvas" width="390" height="844" role="img" aria-label="遊戲畫面：橘貓在夜空下提著籃子接住掉落的星星">遊戲畫面：一隻橘貓在夜晚星空下，提著編織籃接住掉下來的星星。</canvas>
+    <div id="safe-probe" class="safe-probe" aria-hidden="true"></div>
+
+    <header id="hud" class="hud is-hidden" aria-label="遊戲狀態">
+      <div class="hud-left">
+        <div class="score-pill">
+          <span class="pill-label">分數</span>
+          <output id="score" class="score-value" aria-label="目前分數">0</output>
+        </div>
+        <div class="sub-row">
+          <span id="comboBadge" class="combo-badge" hidden>連擊 ×2</span>
+          <span id="bestChip" class="best-chip" role="img" aria-label="最高分 0"><span class="best-star" aria-hidden="true">★</span><span class="best-label" aria-hidden="true">最高</span><span id="best" aria-hidden="true">0</span></span>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div id="lives" class="lives" role="img" aria-label="剩餘生命 3 顆">
+          <span class="heart" data-heart="1"><svg viewBox="0 0 24 22" aria-hidden="true" focusable="false"><path d="M12 20.2C6.2 16.1 2.2 12.7 2.2 8.5 2.2 5.4 4.6 3 7.6 3c1.8 0 3.4.9 4.4 2.3C13 3.9 14.6 3 16.4 3c3 0 5.4 2.4 5.4 5.5 0 4.2-4 7.6-9.8 11.7Z"/></svg></span>
+          <span class="heart" data-heart="2"><svg viewBox="0 0 24 22" aria-hidden="true" focusable="false"><path d="M12 20.2C6.2 16.1 2.2 12.7 2.2 8.5 2.2 5.4 4.6 3 7.6 3c1.8 0 3.4.9 4.4 2.3C13 3.9 14.6 3 16.4 3c3 0 5.4 2.4 5.4 5.5 0 4.2-4 7.6-9.8 11.7Z"/></svg></span>
+          <span class="heart" data-heart="3"><svg viewBox="0 0 24 22" aria-hidden="true" focusable="false"><path d="M12 20.2C6.2 16.1 2.2 12.7 2.2 8.5 2.2 5.4 4.6 3 7.6 3c1.8 0 3.4.9 4.4 2.3C13 3.9 14.6 3 16.4 3c3 0 5.4 2.4 5.4 5.5 0 4.2-4 7.6-9.8 11.7Z"/></svg></span>
+        </div>
+        <span id="levelChip" class="level-chip">夜晚 1</span>
+      </div>
+
+      <div class="hud-right">
+        <button id="soundBtn" class="icon-btn js-sound" type="button" aria-label="音效：開啟" title="音效：開啟">
+          <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="M15.2 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="m16 9.5 5 5"/><path d="m21 9.5-5 5"/></svg>
+        </button>
+        <button id="pauseBtn" class="icon-btn" type="button" aria-label="暫停遊戲" title="暫停遊戲">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 6v12"/><path d="M15.5 6v12"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="playHint" class="play-hint is-hidden" aria-hidden="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"/><path d="m7.5 8.5-3.5 3.5 3.5 3.5"/><path d="m16.5 8.5 3.5 3.5-3.5 3.5"/></svg>
+      <span class="touch-only">按住畫面左右滑動</span>
+      <span class="desktop-only">移動滑鼠或按 ← → 接星星</span>
+    </div>
+
+    <div id="toast" class="toast" aria-hidden="true"></div>
+
+    <section id="startScreen" class="overlay overlay-start" aria-label="開始畫面">
+      <div class="card start-card" role="dialog" aria-modal="true" aria-labelledby="startTitle" aria-describedby="startSubtitle">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> 今晚的星星掉下來了 <span aria-hidden="true">✦</span></p>
+        <h1 id="startTitle" class="title">橘貓<span class="title-gold">接星星</span></h1>
+        <p id="startSubtitle" class="subtitle">陪橘貓收集今晚掉下來的星星，<br>接得越多，夜晚越亮。</p>
+
+        <ul class="howto" aria-label="玩法說明">
+          <li>
+            <span class="howto-icon howto-move" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 12h17"/><path d="m7 8.5-3.5 3.5L7 15.5"/><path d="m17 8.5 3.5 3.5-3.5 3.5"/></svg>
+            </span>
+            <div class="howto-copy"><strong>左右移動</strong><span>按住畫面拖曳橘貓</span></div>
+          </li>
+          <li>
+            <span class="howto-icon howto-star" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="m12 3 2.7 5.7 6.2.8-4.5 4.3 1.1 6.2L12 17.1 6.5 20l1.1-6.2L3.1 9.5l6.2-.8L12 3Z"/></svg>
+            </span>
+            <div class="howto-copy"><strong>接住星星</strong><span>連擊越多，分數越高</span></div>
+          </li>
+          <li>
+            <span class="howto-icon howto-cloud" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M6.2 17.5h11.2a3.6 3.6 0 0 0 .6-7.1A5.6 5.6 0 0 0 7.3 9.1a4.2 4.2 0 0 0-1.1 8.4Z"/><path d="m12.5 12-1.7 3.1h2.6l-1.4 3"/></svg>
+            </span>
+            <div class="howto-copy"><strong>避開烏雲</strong><span>撞到或漏接會少一顆心</span></div>
+          </li>
+        </ul>
+
+        <div class="start-meta"><span>最高分</span><strong id="startBest">0</strong></div>
+
+        <button id="startBtn" class="btn btn-primary btn-xl" type="button">
+          <span>開始接星星</span>
+          <span class="btn-spark" aria-hidden="true">★</span>
+        </button>
+        <button class="card-sound js-sound" type="button" aria-label="音效：開啟" title="音效：開啟">
+          <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="M15.2 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="m16 9.5 5 5"/><path d="m21 9.5-5 5"/></svg>
+        </button>
+
+
+        <p class="start-foot">
+          <span class="touch-only">手指按住畫面左右滑動</span>
+          <span class="desktop-only">滑鼠移動 · 鍵盤 ← → 也可以</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="pauseScreen" class="overlay overlay-pause" aria-label="暫停畫面" hidden>
+      <div class="card pause-card" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> 先喘口氣 <span aria-hidden="true">✦</span></p>
+        <h2 id="pauseTitle" class="card-title">休息一下</h2>
+        <p class="card-hint">星星會在這裡等你，準備好再繼續。</p>
+        <p class="pause-note">目前分數 <strong id="pauseScore">0</strong></p>
+        <button id="resumeBtn" class="btn btn-primary btn-lg" type="button">繼續接星星</button>
+        <div class="btn-row">
+          <button id="restartBtn" class="btn btn-ghost" type="button">重新開始</button>
+          <button id="homeBtn" class="btn btn-ghost" type="button">回到主畫面</button>
+        </div>
+        <button class="btn btn-ghost btn-sound js-sound" type="button" aria-label="音效：開啟">
+          <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="M15.2 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M17.8 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9.5v5h3.6l4.4 3.8V5.7L7.6 9.5H4Z"/><path d="m16 9.5 5 5"/><path d="m21 9.5-5 5"/></svg>
+          <span class="sound-label">音效：開啟</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="overScreen" class="overlay overlay-over" aria-label="結算畫面" hidden>
+      <div class="card over-card" role="dialog" aria-modal="true" aria-labelledby="overTitle">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> 今晚的收穫 <span aria-hidden="true">✦</span></p>
+        <h2 id="overTitle" class="card-title">星星裝滿籃子啦！</h2>
+        <div id="newRecordBadge" class="new-record" hidden>新紀錄！</div>
+        <p class="result-label">本局分數</p>
+        <p id="finalScore" class="result-score" aria-live="off">0</p>
+        <div class="stats-grid">
+          <div class="stat"><strong id="finalCaught">0</strong><span>接住星數</span></div>
+          <div class="stat"><strong id="finalCombo">0</strong><span>最高連擊</span></div>
+          <div class="stat"><strong id="finalLevel">1</strong><span>夜晚等級</span></div>
+        </div>
+        <p class="result-best">最高分 <strong id="finalBest">0</strong></p>
+        <button id="replayBtn" class="btn btn-primary btn-xl" type="button">
+          <span>再玩一次</span>
+          <span class="btn-spark" aria-hidden="true">★</span>
+        </button>
+        <button id="overHomeBtn" class="btn btn-ghost btn-home" type="button">回到主畫面</button>
+      </div>
+    </section>
+
+    <div id="errorBanner" class="error-banner" role="alert" hidden></div>
+    <div id="liveRegion" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  </div>
+  <noscript>
+    <p class="noscript-note">請開啟 JavaScript 才能玩「橘貓接星星」。</p>
+  </noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

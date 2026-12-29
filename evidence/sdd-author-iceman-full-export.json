@@ -1,0 +1,89 @@
+{
+  "info": {
+    "id": "ses_d3e31f462ffevn9QA46HdcHpV1",
+    "projectID": "3c45a4f74df4542fa0b6ba0c03c922b76e650f0f",
+    "model": {
+      "id": "iceman-free",
+      "providerID": "opencode",
+      "variant": "default"
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "reasoning": 0,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    "outcome": "interrupted",
+    "time": {
+      "created": 1798547835806,
+      "updated": 1798547985712,
+      "busy": 1798547835822,
+      "idle": 1798547985714
+    },
+    "title": "橘貓接星星 SDD 撰寫（專案監督者）",
+    "location": {
+      "directory": "/tmp/opencode"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_2c1ce0ba70019UpCgviWT51TR9",
+      "time": {
+        "created": 1798547835830
+      },
+      "text": "你是專案監督者。請勿使用工具。用繁體中文（台灣用語）輸出完整 Markdown 檔（SDD.md），不要任何前言。專案：橘貓接星星，手機網頁小遊戲，T1 公開，免費優先；原生 HTML/CSS/Canvas 2D + Web Audio + ES Modules，無外部套件/CDN/後端，Node 測試，GitHub Actions 部署 GitHub Pages。玩法：手指拖曳（桌機滑鼠、鍵盤←→/AD）移動下方提籃橘貓，接星星、避烏雲；普通星+10、彩虹星+50且不斷連擊、愛心補1命（滿命+20）、烏雲或漏接普通星扣1命；生命3、連擊每4顆升倍最高×5、每12顆升夜晚等級最多8級；開始、暫停（P/Esc、切分頁自動暫停）、結算（再玩一次/回首頁）、最高分與靜音存 localStorage（無個資）；音效 Web Audio 合成；原創繪本風夜空+暖橘虎斑貓程序化繪製；手機390×844與桌機1440×900不裁切溢出，場地寬上限720px、按鈕≥44px、鍵盤可操作、無障礙；CSP嚴格、不用 innerHTML 插入外部資料、無追蹤器。模組：engine（純邏輯可測）、renderer、audio、storage、i18n、main。效能：可互動<1.5s、index≤40KB、總量≤250KB、60fps 並降粒子。測試：計分/碰撞/生命/倍率/暫停重置單元測試、SAST/密鑰/無外部資源、Chrome雙尺寸截圖與實際遊玩流程、Pages HTTP 200。章節須含：文件資訊與風險分級、需求目標、功能規格、狀態機、模組架構與介面、視覺音效、版面無障礙、效能、隱私資安、部署 CI/CD、測試驗收、預設值限制、變更紀錄。至少1500字，具體可驗收。",
+      "files": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_2c1ce0bbb001G9gOhnC6ICV7QT",
+      "time": {
+        "created": 1798547835838,
+        "firstToken": 1798547851516,
+        "streamed": 1798547985710,
+        "completed": 1798547985712
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "iceman-free",
+        "providerID": "opencode",
+        "variant": "default"
+      },
+      "content": [
+        {
+          "type": "reasoning",
+          "text": "**Planning the Markdown file**\n\nThe user has asked for a complete Markdown file (SDD.md) in Traditional Chinese (Taiwan usage) with specific sections. I need to include all the details like project description, gameplay mechanics, modules, performance, testing, and more. I’ll make sure to follow the constraints: no external packages, no backend, and specific deployment requirements. I’ll also need to ensure the file is at least 1500 words and includes testable specifications. I’ll structure it clearly and avoid using any tools, as requested.**Drafting the SDD**\n\nI’m starting to draft the SDD for the project. I’ll make sure to include all the required sections, like risk grading, performance, and testing. I’ll use concrete numbers and checklists to make it testable. The sections will cover everything from functionality to deployment and privacy. I’ll also use Taiwan-specific terms, like “專案” and “部署,” to keep it consistent. I’ll include interface sketches and risk grading rationale for T1 public. Time to dive into the details and start writing!",
+          "native": {
+            "reasoningField": "reasoning_content"
+          },
+          "time": {
+            "created": 1798547851519,
+            "completed": 1798547985708
+          }
+        },
+        {
+          "type": "text",
+          "text": "# SDD.md — 橘貓接星星 軟體設計文件\n\n## 1. 文件資訊與風險分級\n\n| 欄位 | 內容 |\n|---|---|\n| 文件名稱 | SDD.md（Software Design Document） |\n| 專案名稱 | 橘貓接星星（Orange Cat Catching Stars） |\n| 文件版本 | v1.0 |\n| 撰寫日期 | 2026-12-29 |\n| 文件狀態 | 草案（待實作與驗收） |\n| 專案類型 | 手機網頁小遊戲（Mobile-first Web Game） |\n| 發佈等級 | T1 公開（Public） |\n| 授權/成本策略 | 免費優先、無付費依賴、無後端費用 |\n| 技術基線 | 原生 HTML / CSS / Canvas 2D / Web Audio / ES Modules |\n| 測試與部署 | Node 測試、GitHub Actions 部署 GitHub Pages |\n| 目標平台 | 手機瀏覽器優先，桌機瀏覽器相容 |\n\n### 1.1 風險分級（T1 公開）\n\n| 風險面向 | 等級 | 說明 | 控制措施 |\n|---|---|---|---|\n| 個資/隱私 | 低 | 不蒐集個資、不建立帳號、不傳送遊戲資料到伺服器 | 僅使用 localStorage 儲存最高分與靜音設定；無追蹤器 |\n| 資安供應鏈 | 低中 | 公開靜態頁面仍可能被植入惡意第三方資源 | 禁止外部套件/CDN/後端；嚴格 CSP；CI 檢查外部資源 |\n| 可用性/體驗 | 中 | 手機效能差會造成掉幀、誤觸、畫面溢出 | 60fps 目標、粒子降級、固定場地上限、雙尺寸驗收 |\n| 內容安全 | 低 | 無使用者上傳內容、無聊天室 | 不使用 `innerHTML` 插入外部資料；僅使用文字節點/固定模板 |\n| 維運風險 | 低 | 靜態部署、無資料庫 | GitHub Pages 部署、HTTP 200 健康檢查、可回滾版本 |\n\n**風險結論**：本專案為 T1 公開靜態遊戲，主要風險集中在前端效能、瀏覽器相容性與供應鏈污染。設計以「零外部依賴、可測試純邏輯、嚴格 CSP、固定資源預算」作為核心控制。\n\n## 2. 需求目標\n\n### 2.1 產品目標\n\n1. 提供一款可在手機瀏覽器立即遊玩的休閒小遊戲，玩家操作橘貓接住星星、避開烏雲。\n2. 以原創繪本風視覺建立辨識度，無需下載、無需註冊、開啟即玩。\n3. 在低成本、零後端、零外部依賴條件下，兼顧可維護性、可測試性與可部署性。\n\n### 2.2 使用者目標\n\n| 使用者 | 目標 | 成功標準 |\n|---|---|---|\n| 手機玩家 | 單手拖曳即可遊玩 | 390×844 畫面不裁切、不溢出，按鈕可點擊，操作延遲可接受 |\n| 桌機玩家 | 用滑鼠或鍵盤遊玩 | 1440×900 正常顯示，滑鼠拖曳與 ←→/AD 皆可控制 |\n| 回訪玩家 | 挑戰更高分 | 最高分正確保存並在首頁/結算顯示 |\n| 無障礙使用者 | 可理解與操作 | 鍵盤可操作、焦點可見、文字對比足夠、狀態有文字提示 |\n\n### 2.3 非目標（Out of Scope）\n\n- 不提供多人連線、排行榜伺服器、帳號系統。\n- 不提供外部圖片/音訊素材下載、CDN、第三方字型。\n- 不提供付費道具、廣告、追蹤分析。\n- 不支援離線安裝 PWA（本版不強制，可作未來擴充）。\n\n### 2.4 成功指標（可驗收）\n\n- 首次可互動時間（本機/Pages 快取後情境）< 1.5 秒（見第 8 章量測條件）。\n- `index.html` 傳輸/檔案大小 ≤ 40 KB；整體發佈資源總量 ≤ 250 KB。\n- 手機 390×844 與桌機 1440×900 截圖無裁切、無水平捲軸溢出。\n- 核心規則單元測試覆蓋計分、碰撞、生命、倍率、暫停重置，全部通過。\n- GitHub Pages 部署後首頁 HTTP 200。\n\n## 3. 功能規格\n\n### 3.1 遊戲核心規則\n\n| 項目 | 規格 | 驗收條件 |\n|---|---|---|\n| 場地 | 直式夜空場地，寬度上限 720px，置中顯示 | 桌機寬 1440 時場地寬不超過 720px；手機寬 390 時自適應不溢出 |\n| 玩家角色 | 下方提籃橘貓，可左右移動 | 角色不移出場地邊界 |\n| 操作 | 手指拖曳、滑鼠拖曳/按住移動、鍵盤 ←→ / A D | 三種輸入皆可移動；觸控時頁面不跟著捲動 |\n| 掉落物 | 普通星、彩虹星、愛心、烏雲 | 四種類型皆可生成並可見 |\n| 生命 | 初始 3，最大 3（顯示上限 3） | 開始新局生命固定為 3 |\n| 計分 | 普通星 +10；彩虹星 +50；愛心滿命時 +20 | 分數即時更新且累加正確 |\n| 連擊 | 接住普通星或彩虹星累積連擊；彩虹星「不斷連擊」 | 接彩虹星後連擊不歸零；漏接普通星或碰烏雲才依規則重置 |\n| 倍率 | 每 4 顆連擊升 1 倍，最高 ×5 | 連擊 0-3=×1，4-7=×2，8-11=×3，12-15=×4，16+=×5 |\n| 夜晚等級 | 每接住 12 顆（可計分星星）升 1 級，最多 8 級 | 等級 1~8；達 8 級後不再增加 |\n| 扣命 | 碰到烏雲扣 1 命；漏接普通星扣 1 命 | 兩種事件各扣 1 命；生命 0 進入結算 |\n| 補命 | 愛心補 1 命；滿命時不補命改 +20 分 | 生命 3 時吃愛心，生命仍為 3、分數 +20 |\n| 暫停 | 按 P / Esc 切換暫停；切換瀏覽器分頁自動暫停 | 暫停時掉落物停止、計時停止、輸入不累計分數 |\n| 結算 | 生命歸零顯示結算面板 | 顯示本局分數、最高分、再玩一次、回首頁 |\n| 紀錄 | 最高分與靜音設定存 localStorage | 重新整理後仍保留；無個資欄位 |\n\n### 3.2 掉落物規則明細\n\n| 類型 | 效果 | 連擊 | 生命 | 分數 | 生成權重（預設） | 備註 |\n|---|---:|---|---:|---:|---:|---|\n| 普通星 | 接住得分 | +1 | 不變 | +10 × 倍率 | 62% | 漏接扣 1 命並重置連擊 |\n| 彩虹星 | 高分獎勵 | +1 且不斷連擊 | 不變 | +50 × 倍率 | 12% | 「不斷連擊」定義：接住彩虹星不會因任何連擊衰減規則中斷；僅漏接普通星或碰烏雲會重置 |\n| 愛心 | 補命 | 不變 | +1（上限 3） | 滿命時 +20 | 10% | 未滿命時不加分 |\n| 烏雲 | 障礙 | 重置為 0 | -1 | 0 | 16% | 漏接烏雲不扣命 |\n\n### 3.3 分數與倍率計算\n\n- 基礎得分：普通星 10、彩虹星 50。\n- 實際得分：`floor(基礎得分 × 目前倍率)`。\n- 倍率由連擊決定：\n\n```text\n倍率 = min(5, 1 + floor(連擊數 / 4))\n```\n\n| 連擊數 | 倍率 |\n|---:|---:|\n| 0–3 | ×1 |\n| 4–7 | ×2 |\n| 8–11 | ×3 |\n| 12–15 | ×4 |\n| 16 以上 | ×5 |\n\n**驗收範例**：\n- 連擊 3 時接普通星：+10。\n- 連擊 4 時接普通星：+20。\n- 連擊 16 時接彩虹星：+250。\n- 生命滿時接愛心：+20，連擊不變。\n\n### 3.4 關卡節奏與難度\n\n- 遊戲為無限生存制，無固定關卡結束，依生命歸零結算。\n- 夜晚等級影響背景氛圍與掉落速度，不改變基本得分規則。\n- 難度曲線平滑：每提升夜晚等級，掉落速度增加 6%，生成間隔縮短 4%，上限受預設值限制。\n- 夜晚等級計算：`level = min(8, 1 + floor(已接住可計分星星數 / 12))`。\n\n## 4. 狀態機\n\n### 4.1 狀態清單\n\n| 狀態 | 說明 | 進入條件 | 離開條件 |\n|---|---|---|---|\n| `BOOT` | 載入資源、初始化模組 | 頁面載入 | 初始化完成進入 `HOME` |\n| `HOME` | 首頁/開始畫面 | 初始化完成或結算返回 | 按開始進入 `PLAYING` |\n| `PLAYING` | 遊戲進行中 | 開始或再玩一次 | 按暫停/切分頁進入 `PAUSED`；生命歸零進入 `GAME_OVER` |\n| `PAUSED` | 暫停中 | 遊戲中按 P/Esc 或分頁隱藏 | 按繼續回 `PLAYING`；按回首頁回 `HOME` |\n| `GAME_OVER` | 結算畫面 | 生命歸零 | 再玩一次進入 `PLAYING`；回首頁進入 `HOME` |\n\n### 4.2 狀態轉移表\n\n| 目前狀態 | 事件 | 下一狀態 | 動作 |\n|---|---|---|---|\n| BOOT | `init_success` | HOME | 顯示首頁、讀取 localStorage、繪製首幀 |\n| HOME | `start_click` | PLAYING | 重置局內資料、開始計時/生成 |\n| PLAYING | `pause_toggle` | PAUSED | 停止更新、顯示暫停面板 |\n| PLAYING | `visibility_hidden` | PAUSED | 自動暫停、記錄暫停來源為系統 |\n| PLAYING | `life_zero` | GAME_OVER | 停止生成、寫入最高分、顯示結算 |\n| PAUSED | `resume_click` / `pause_toggle` | PLAYING | 恢復更新（不補償遺失掉落） |\n| PAUSED | `home_click` | HOME | 清理局內物件、保留最高分/靜音 |\n| GAME_OVER | `retry_click` | PLAYING | 完整重置局內資料並開始 |\n| GAME_OVER | `home_click` | HOME | 回首頁顯示最高分 |\n\n### 4.3 暫停與重置規則\n\n- 暫停時必須停止：物件位移、生成計時器、動畫邏輯時間累加、連擊/分數變化。\n- 暫停時允許：切換靜音、查看說明、按鈕焦點移動。\n- `visibilitychange` 為 `hidden` 時，若目前為 `PLAYING`，必須自動轉為 `PAUSED`。\n- 恢復時不得把暫停期間的時間差一次性補回，避免物件瞬移。\n- `retry_click` 與 `start_click` 都必須呼叫同一個重置流程，確保沒有殘留狀態。\n\n**重置清單（必須全部歸零/還原）**：\n- 分數=0、生命=3、連擊=0、倍率=1、夜晚等級=1。\n- 已接住可計分星星數=0。\n- 掉落物陣列清空、粒子清空。\n- 生成計時器、速度倍率、角色位置回預設。\n- 暫停旗標=false、結算旗標=false。\n\n## 5. 模組架構與介面\n\n### 5.1 模組總覽\n\n| 模組 | 檔案 | 職責 | 依賴 |\n|---|---|---|---|\n| engine | `src/engine.js` | 純邏輯：狀態、計分、碰撞、生命、倍率、生成判定、重置 | 無（純函式/可測） |\n| renderer | `src/renderer.js` | Canvas 繪製：背景、角色、掉落物、HUD、粒子 | engine 提供狀態 |\n| audio | `src/audio.js` | Web Audio 合成音效與靜音控制 | 瀏覽器 AudioContext |\n| storage | `src/storage.js` | localStorage 讀寫與容錯 | 瀏覽器 localStorage |\n| i18n | `src/i18n.js` | 文案字典與文字查詢 | 無 |\n| main | `src/main.js` | DOM 綁定、輸入、主迴圈、狀態機協調 | 以上模組 |\n\n依賴方向原則：`main` 可呼叫其他模組；其他模組不得反向依賴 `main`；`engine` 不得存取 DOM、Canvas、Audio、localStorage。\n\n### 5.2 目錄建議\n\n```text\n.\n├─ index.html\n├─ styles.css\n├─ src/\n│  ├─ main.js\n│  ├─ engine.js\n│  ├─ renderer.js\n│  ├─ audio.js\n│  ├─ storage.js\n│  └─ i18n.js\n├─ tests/\n│  ├─ engine.score.test.mjs\n│  ├─ engine.collision.test.mjs\n│  ├─ engine.life.test.mjs\n│  ├─ engine.multiplier.test.mjs\n│  └─ engine.pause-reset.test.mjs\n├─ .github/workflows/deploy.yml\n└─ SDD.md\n```\n\n### 5.3 關鍵介面（設計契約）\n\n以下為建議介面，實作可微調名稱，但輸入/輸出語意與可測性必須保留。\n\n```js\n// engine.js\nexport function createInitialState(config) => state\nexport function resetGame(state, config) => nextState\nexport function startGame(state, nowMs) => nextState\nexport function togglePause(state, source) => nextState\nexport function updateGame(state, input, dtMs, nowMs, rng) => nextState\nexport function movePlayer(state, direction, dtMs, config) => nextState\nexport function setPlayerX(state, x, config) => nextState\nexport function spawnEntity(state, rng, config) => nextState\nexport function resolveCatch(state, entity, config) => nextState\nexport function resolveMiss(state, entity, config) => nextState\nexport function checkCollision(a, b) => boolean\nexport function getMultiplier(combo) => number\nexport function getNightLevel(caughtStars) => number\n```\n\n```js\n// renderer.js\nexport function createRenderer(canvas, ctx) => renderer\nexport function resizeRenderer(renderer, viewport) => void\nexport function renderFrame(renderer, state, assets) => void\n```\n\n```js\n// audio.js\nexport function createAudio() => audioApi\nexport function unlockAudio(audioApi) => Promise<void>\nexport function playSfx(audioApi, name) => void\nexport function setMuted(audioApi, muted) => void\nexport function getMuted(audioApi) => boolean\n```\n\n```js\n// storage.js\nexport function loadSettings() => { highScore: number, muted: boolean }\nexport function saveHighScore(score) => void\nexport function saveMuted(muted) => void\n```\n\n```js\n// i18n.js\nexport function t(key, params) => string\nexport function getLocale() => 'zh-TW'\n```\n\n### 5.4 engine 狀態資料結構（建議）\n\n```js\nconst state = {\n  phase: 'HOME', // BOOT|HOME|PLAYING|PAUSED|GAME_OVER\n  score: 0,\n  highScore: 0,\n  lives: 3,\n  combo: 0,\n  multiplier: 1,\n  nightLevel: 1,\n  caughtStars: 0,\n  muted: false,\n  player: { x: 180, y: 640, width: 96, height: 64, speed: 520 },\n  entities: [],\n  particles: [],\n  timers: { spawnMs: 0, elapsedMs: 0 },\n  lastResult: { reason: '', finalScore: 0 }\n};\n```\n\n**設計限制**：\n- `engine` 所有函式以資料輸入/輸出為主，避免隱藏全域可變狀態。\n- 隨機性由 `rng()` 注入，測試可用固定亂數種子或 stub。\n- 碰撞採 AABB（軸對齊矩形）判定，規則簡單可測。\n\n## 6. 視覺音效\n\n### 6.1 視覺方向\n\n- 風格：原創繪本風夜空、柔和顆粒感、暖色角色對比冷色背景。\n- 場景：深藍到靛紫漸層夜空、月亮、遠景山丘、少量星點閃爍。\n- 角色：暖橘虎斑貓，頭戴/身旁提籃造型，表情友善；以 Canvas 程序化繪製（圓形、橢圓、貝茲曲線、線條）。\n- 掉落物：普通星（黃色五角星）、彩虹星（多色星+光暈）、愛心（粉紅）、烏雲（灰紫雲朵）。\n- UI：大按鈕、圓角卡片、清楚分數/生命/連擊/倍率顯示。\n\n### 6.2 程序化繪製規範\n\n| 元素 | 繪製方式 | 驗收 |\n|---|---|---|\n| 背景 | 線性漸層 + 星點陣列 + 月亮圓形 | 無外部圖片檔 |\n| 橘貓 | 圓形頭、橢圓身體、三角耳、條紋線條、提籃矩形/弧形 | 可辨識為橘貓與提籃 |\n| 星星 | 路徑繪製五角星 | 普通星與彩虹星可區分 |\n| 雲朵 | 多個重疊圓/橢圓組合 | 烏雲與背景可區分 |\n| 粒子 | 小圓點/星芒，生命週期短 | 高負載時可降級或關閉 |\n\n### 6.3 音效規範（Web Audio 合成）\n\n| 事件 | 音效 | 實作方式 |\n|---|---|---|\n| 接普通星 | 清脆短音 | Oscillator + Gain envelope |\n| 接彩虹星 | 亮麗上行音 | 兩段頻率滑動 |\n| 接愛心 | 溫暖提示音 | 正弦波短旋律 |\n| 扣命/碰雲 | 低沉失誤音 | 三角波/方波低頻短音 |\n| 按鈕 | 輕微點擊音 | 短促 envelope |\n| 結算 | 收束音 | 下降音階 |\n\n**音效限制**：\n- 不載入外部音訊檔案。\n- AudioContext 必須在使用者互動後啟動/解鎖（符合瀏覽器政策）。\n- 靜音開關立即生效，並寫入 localStorage。\n- 靜音時不得產生可聽見輸出（可暫停/降 gain 至 0）。\n\n## 7. 版面無障礙\n\n### 7.1 版面規範\n\n| 項目 | 規格 | 驗收 |\n|---|---|---|\n| 手機基準 | 390×844 | 無裁切、無水平溢出 |\n| 桌機基準 | 1440×900 | 無裁切、內容置中 |\n| 場地寬上限 | 720px | 大螢幕不過寬 |\n| 按鈕尺寸 | 最小 44×44px | 觸控可點擊 |\n| 字體 | 系統字體堆疊（Noto Sans TC/系統預設） | 不依賴外部字型 |\n| 安全邊距 | 16px 以上 | 內容不貼邊 |\n\n### 7.2 無障礙（A11y）\n\n- 所有互動元素使用原生 `button` 或可聚焦元素，不用 `div` 假按鈕。\n- 鍵盤可操作：Tab 可移動焦點、Enter/Space 可觸發按鈕。\n- 遊戲控制：←→/AD 移動、P/Esc 暫停。\n- 焦點可見：按鈕與可聚焦元素有明顯 focus 樣式。\n- 狀態提示：分數、生命、倍率、暫停、結算使用可見文字；關鍵狀態可加 `aria-live=\"polite\"`。\n- 對比：文字與背景對比清楚（目標達 WCAG AA 一般文字對比精神，實作時以深淺色檢查）。\n- 動態效果：粒子可依效能降級；不使用強烈閃爍。\n\n### 7.3 輸入與觸控\n\n- 觸控拖曳時設定 `touch-action: none` 於遊戲區，避免捲動干擾。\n- 滑鼠支援按下拖曳與移動。\n- 鍵盤移動採持續速度控制，放開即停止。\n- 多重輸入同時存在時，以最後有效輸入為準，不產生角色跳躍。\n\n## 8. 效能\n\n### 8.1 效能預算\n\n| 指標 | 目標 | 量測方式 |\n|---|---|---|\n| 可互動時間 | < 1.5 秒 | 本機靜態伺服器或 Pages，Chrome DevTools Performance/Lighthouse 觀察可互動 |\n| index.html 大小 | ≤ 40 KB | `wc -c index.html` 或 CI 檔案大小檢查 |\n| 總量 | ≤ 250 KB | 發佈目錄總檔案大小加總 |\n| 幀率 | 60fps 目標 | Chrome Performance 面板觀察遊戲中 10 秒 |\n| 掉幀處理 | 自動降粒子 | 當平均 FPS 低於 50（連續 2 秒）降低粒子密度 |\n\n### 8.2 效能策略\n\n- 不使用外部套件、字型、圖片、音訊檔，減少請求數。\n- Canvas 只重繪單一場景，不使用多層大型 DOM 動畫。\n- 物件池或簡易陣列回收：離場掉落物移除，避免無限成長。\n- 粒子上限預設 60；低效能模式降為 20 或關閉。\n- `requestAnimationFrame` 驅動主迴圈；暫停時停止更新邏輯。\n- 事件監聽使用被動模式（適用時），避免不必要阻塞。\n\n### 8"
+        }
+      ],
+      "finish": "error",
+      "error": {
+        "type": "aborted",
+        "message": "Step interrupted"
+      }
+    },
+    {
+      "id": "msg_2c1d05532001nSvyAotrFFR70e",
+      "time": {
+        "created": 1798547985714
+      },
+      "type": "idle",
+      "outcome": "interrupted"
+    }
+  ]
+}

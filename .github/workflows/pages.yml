@@ -1,0 +1,94 @@
+name: Verify and Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify (lint, tests, security scan, build, E2E)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Lint (zero-dependency static checks)
+        run: npm run lint
+
+      - name: Unit tests + engine coverage gate
+        run: npm run test:coverage
+
+      - name: Security scan (secrets, SAST, CSP, SCA)
+        run: npm run scan
+
+      - name: Build dist and size budgets
+        run: npm run build
+
+      - name: Chrome availability check (fail-closed)
+        run: google-chrome --version
+
+      - name: Start local static server for E2E
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory dist > /tmp/static-server.log 2>&1 &
+          for i in $(seq 1 40); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then exit 0; fi
+            sleep 0.25
+          done
+          cat /tmp/static-server.log
+          exit 1
+
+      - name: Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)
+        env:
+          E2E_BASE_URL: http://127.0.0.1:8765
+        run: npm run e2e
+
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-evidence
+          path: |
+            evidence/
+            screenshots/
+            coverage/lcov.info
+          if-no-files-found: warn
+
+      - name: Configure GitHub Pages
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy GitHub Pages
+    needs: verify
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,41 @@
+
+> orange-cat-stars-catch@1.0.0 lint
+> node scripts/lint.mjs
+
+[PASS] js_syntax:src/audio.js
+[PASS] js_syntax:src/engine.js
+[PASS] js_syntax:src/i18n.js
+[PASS] js_syntax:src/main.js
+[PASS] js_syntax:src/renderer.js
+[PASS] js_syntax:src/storage.js
+[PASS] js_syntax:scripts/build.mjs
+[PASS] js_syntax:scripts/cdp.mjs
+[PASS] js_syntax:scripts/coverage.mjs
+[PASS] js_syntax:scripts/e2e.mjs
+[PASS] js_syntax:scripts/lint.mjs
+[PASS] js_syntax:scripts/security-scan.mjs
+[PASS] js_syntax:tests/a11y.test.mjs
+[PASS] js_syntax:tests/engine.test.mjs
+[PASS] js_syntax:tests/i18n.test.mjs
+[PASS] js_syntax:tests/storage.test.mjs
+[PASS] css_braces_balanced {=152 }=152
+[PASS] css_parens_balanced (=200 )=200
+[PASS] css_no_import
+[PASS] css_no_external_url
+[PASS] css_no_expression
+[PASS] css_has_focus_visible
+[PASS] css_has_reduced_motion
+[PASS] html_lang_zh_hant
+[PASS] html_single_h1
+[PASS] html_has_viewport
+[PASS] html_buttons_typed
+[PASS] html_no_forbidden_terms
+[PASS] html_has_noscript
+[PASS] html_has_h1_title
+[PASS] manifest_parses 橘貓接星星
+[PASS] manifest_has_icons
+[PASS] manifest_display_standalone
+[PASS] manifest_lang_zh_hant
+---
+lint: 34/34 passed
+[PASS] lint passed
