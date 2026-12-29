@@ -1,9 +1,9 @@
 === 開工前監督者登記程式檢查 ===
 workspace: /home/shenny/Works/ai-template
 registry:  /home/shenny/Works/ai-template/factory/supervisor-registry.md
-registry_last_updated: 2026-12-29 20:36 Asia/Taipei）
+registry_last_updated: 2026-12-29 21:26 Asia/Taipei）
 --- 登記角色摘要（已讀取） ---
-| **工廠監督者** | `openrouter/particle-ai/particle-1:free` | OpenRouter（免費池） | **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；已實際執行本專案 SDD 獨立審查（初評 78 分 → 複評 85 分，會話 `ses_d3e1eff13ffeyHvoD0Q7tR5jiP`，cost 0）。原任 Gemini（Antigravity）額度 0%／`RESOURCE_EXHAUSTED 429`，`opencode/nemotron-3.5-lightning-free` 與 `openrouter/recursive/flint-v1.1:free` 大型審查逾時，依 `QUOTA.md` 自動切換 | 1. `openrouter/nvidia/nemotron-3.5-lightning:free`（SMOKE_OK，cost 0；大型審查較慢）<br>2. `opencode/iceman-free`（正常；僅於專案監督者換手後啟用）<br>3. Gemini（0%，待 2027-01-05 回復） |
+| **工廠監督者** | `openrouter/particle-ai/particle-1:free` | OpenRouter（免費池） | **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；本專案規格閘門 78→85→92→**97 PASS**；最終三閘門 **派工 95／驗收 97／交付 96 PASS、overall_pass=true**（會話 `ses_d3e1eff13ffeyHvoD0Q7tR5jiP`，cost 0） | 1. `openrouter/nvidia/nemotron-3.5-lightning:free`（SMOKE_OK，cost 0；大型審查較慢）<br>2. `opencode/iceman-free`（正常；僅於專案監督者換手後啟用）<br>3. Gemini（0%，待 2027-01-05 回復） |
 | **專案監督者** | `opencode/iceman-free` | OpenCode 內建（免費） | **正常**：`SMOKE_OK 6*7=42`（`ses_d3e35fdb1ffe3vS3VcaDJLBVez`，cost 0）；角色確認回覆正常（`ses_d3e3492e4ffeKIjjKkGmG6qJ8P`，cost 0）。原任 `flint-v1.1-free` 回傳 429（`retryAfterMs=4176000`），依 `QUOTA.md` 自動交接 | 1. `opencode/deepseek-v4.1-flash-free`（重試後正常；啟用時工人換手）<br>2. `opencode/muse-ember-1.1-free`（目前 429，待回復） |
 | **工人（輪替）** | `openrouter/deepseek/deepseek-v4.1-flash-1214`（Orca 主會話） | OpenRouter（Orca 主會話） | **正常**：本會話已實際回應需求並操作工具（讀取工廠文件、執行登記檢查、備份）；工人備援 `opencode/deepseek-v4.1-flash-free` 煙霧測試 `SMOKE_OK 6*7=42`（`ses_d3e35d7b8ffebvIXqnOQSpcVnk`，重試後成功，工具回報 cost 0.0018） | 1. `opencode/deepseek-v4.1-flash-free`（重試後正常）<br>2. `opencode/iceman-free`（僅於專案監督者換手後啟用） |
 handover:  /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md

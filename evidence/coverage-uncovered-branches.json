@@ -1,0 +1,81 @@
+{
+  "engine_uncovered_branches": [
+    {
+      "line": 68,
+      "block": "9",
+      "branch": "0"
+    },
+    {
+      "line": 69,
+      "block": "10",
+      "branch": "0"
+    },
+    {
+      "line": 109,
+      "block": "15",
+      "branch": "0"
+    },
+    {
+      "line": 119,
+      "block": "18",
+      "branch": "0"
+    },
+    {
+      "line": 121,
+      "block": "19",
+      "branch": "0"
+    },
+    {
+      "line": 122,
+      "block": "20",
+      "branch": "0"
+    },
+    {
+      "line": 126,
+      "block": "22",
+      "branch": "0"
+    },
+    {
+      "line": 138,
+      "block": "29",
+      "branch": "0"
+    },
+    {
+      "line": 149,
+      "block": "37",
+      "branch": "0"
+    },
+    {
+      "line": 196,
+      "block": "54",
+      "branch": "0"
+    },
+    {
+      "line": 197,
+      "block": "55",
+      "branch": "0"
+    },
+    {
+      "line": 310,
+      "block": "70",
+      "branch": "0"
+    },
+    {
+      "line": 333,
+      "block": "78",
+      "branch": "0"
+    },
+    {
+      "line": 529,
+      "block": "122",
+      "branch": "0"
+    },
+    {
+      "line": 502,
+      "block": "134",
+      "branch": "0"
+    }
+  ],
+  "count": 15,
+  "note": "分支覆蓋 126/141=89.36%（門檻85%）；未覆蓋分支多為防禦性 fallback 與非必要路徑。"
+}

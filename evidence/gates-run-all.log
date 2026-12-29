@@ -1,0 +1,144 @@
+=== 開工前監督者登記程式檢查 ===
+workspace: /home/shenny/Works/ai-template
+registry:  /home/shenny/Works/ai-template/factory/supervisor-registry.md
+registry_last_updated: 2026-12-29 21:26 Asia/Taipei）
+--- 登記角色摘要（已讀取） ---
+| **工廠監督者** | `openrouter/particle-ai/particle-1:free` | OpenRouter（免費池） | **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；本專案規格閘門 78→85→92→**97 PASS**；最終三閘門 **派工 95／驗收 97／交付 96 PASS、overall_pass=true**（會話 `ses_d3e1eff13ffeyHvoD0Q7tR5jiP`，cost 0） | 1. `openrouter/nvidia/nemotron-3.5-lightning:free`（SMOKE_OK，cost 0；大型審查較慢）<br>2. `opencode/iceman-free`（正常；僅於專案監督者換手後啟用）<br>3. Gemini（0%，待 2027-01-05 回復） |
+| **專案監督者** | `opencode/iceman-free` | OpenCode 內建（免費） | **正常**：`SMOKE_OK 6*7=42`（`ses_d3e35fdb1ffe3vS3VcaDJLBVez`，cost 0）；角色確認回覆正常（`ses_d3e3492e4ffeKIjjKkGmG6qJ8P`，cost 0）。原任 `flint-v1.1-free` 回傳 429（`retryAfterMs=4176000`），依 `QUOTA.md` 自動交接 | 1. `opencode/deepseek-v4.1-flash-free`（重試後正常；啟用時工人換手）<br>2. `opencode/muse-ember-1.1-free`（目前 429，待回復） |
+| **工人（輪替）** | `openrouter/deepseek/deepseek-v4.1-flash-1214`（Orca 主會話） | OpenRouter（Orca 主會話） | **正常**：本會話已實際回應需求並操作工具（讀取工廠文件、執行登記檢查、備份）；工人備援 `opencode/deepseek-v4.1-flash-free` 煙霧測試 `SMOKE_OK 6*7=42`（`ses_d3e35d7b8ffebvIXqnOQSpcVnk`，重試後成功，工具回報 cost 0.0018） | 1. `opencode/deepseek-v4.1-flash-free`（重試後正常）<br>2. `opencode/iceman-free`（僅於專案監督者換手後啟用） |
+handover:  /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+handover_registry_checked_box: PASS
+handover_registry_read_box: PASS
+handover_identity_recorded: PASS
+[PASS] 監督者登記檢查通過，可以開工。
+=== 開工前監督者選擇程式檢查 ===
+registry: /home/shenny/Works/ai-template/factory/supervisor-registry.md
+[PASS] registry_exists
+[PASS] factory_supervisor_selected
+[PASS] project_supervisor_selected
+factory_supervisor: `openrouter/particle-ai/particle-1:free`
+project_supervisor: `opencode/iceman-free`
+[PASS] supervisors_different_model factory=`openrouter/particle-ai/particle-1:free` project=`opencode/iceman-free`
+[PASS] supervisors_different_family factory_family=`openrouter project_family=iceman
+[PASS] factory_has_status_or_quota **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；本專案規格閘門 78→85→92→**97 PASS**；最終三閘門 **派工 95／驗收 97／交付 96 PASS、o
+[PASS] project_has_status_or_quota **正常**：`SMOKE_OK 6*7=42`（`ses_d3e35fdb1ffe3vS3VcaDJLBVez`，cost 0）；角色確認回覆正常（`ses_d3e3492e4ffeKIjjKkGmG6qJ8P`，cost 0）。原任 `
+[PASS] factory_has_real_test_evidence
+[PASS] project_has_real_test_evidence
+[PASS] criteria_strongest_recorded
+[PASS] criteria_quota_recorded
+[PASS] criteria_stable_recorded
+[PASS] criteria_different_family_recorded
+[PASS] criteria_real_test_recorded
+[PASS] handover_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] handover_has_factory_supervisor
+[PASS] handover_has_project_supervisor
+[PASS] handover_has_selection_check
+---
+[PASS] 兩位監督者選擇檢查通過（已選定、不同家族、有實測/額度/穩定證據）。
+=== 規格閘門檢查（先規格後派工）===
+[PASS] sdd_exists projects/orange-cat-stars-catch-20261229/SDD.md
+[PASS] handover_exists projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] sdd_has_required_sections found=['需求', '目標', '功能', '驗收', '隱私', '部署', '測試', '規格']
+[PASS] sdd_min_length chars=37250
+[PASS] handover_has_project_supervisor
+[PASS] handover_has_spec_author
+[PASS] handover_has_factory_supervisor
+[PASS] handover_has_spec_gate_score score=97
+[PASS] spec_gate_score_meets_standard score=97 min=95
+[PASS] handover_has_spec_gate_pass
+[PASS] handover_has_dispatch_allowed_field
+---
+[PASS] 規格閘門通過，可派工動工。
+[PASS] [S1-技術模板] template_PROJECT-BRIEF-TEMPLATE.md
+[PASS] [S1-技術模板] template_SDD-TEMPLATE.md
+[PASS] [S1-技術模板] template_TDD-TEMPLATE.md
+[PASS] [S1-技術模板] template_WORKFLOW-TEMPLATE.md
+[PASS] [S1-技術模板] template_HANDOVER-TEMPLATE.md
+[PASS] [S1-技術模板] project_has_SDD
+[PASS] [S1-技術模板] project_has_TDD
+[PASS] [S1-技術模板] project_has_HANDOVER
+[PASS] [S2-資安弱掃] no_secret_patterns clean
+[PASS] [S2-資安弱掃] no_env_files clean
+[PASS] [S2-資安弱掃] no_external_scripts_or_cdn html_files=2
+[PASS] [S3-CI-CD] workflow_exists count=1
+[PASS] [S3-CI-CD] pages_or_deploy_workflow need GitHub Pages/deploy workflow
+[PASS] [S3-CI-CD] handover_mentions_ci_cd
+[PASS] [S4-效能] index_exists
+[PASS] [S4-效能] index_size_budget bytes=10423 limit=500000
+[PASS] [S4-效能] image_size_budget images=17
+[PASS] [S5-多語系在地化] locale_terms_exists
+[PASS] [S5-多語系在地化] html_lang_zh_hant
+[PASS] [S5-多語系在地化] no_forbidden_mainland_terms clean
+[PASS] [S6-隱私] handover_has_privacy_level
+[PASS] [S6-隱私] no_tracking_scripts no common trackers
+[PASS] [S7-備份還原] handover_has_backup_field
+[PASS] [S7-備份還原] handover_has_restore_or_rollback
+[PASS] [S7-備份還原] project_files_exist
+[PASS] [S8-監控告警] handover_has_monitoring_or_alert
+[PASS] [S8-監控告警] factory_has_alert_rule
+---
+[PASS] full factory gate passed
+[PASS] [S1-registry-folder] project_under_projects path=/home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229
+[PASS] [S1-registry-folder] registry_exists /home/shenny/Works/ai-template/factory/supervisor-registry.md
+[PASS] [S1-registry-folder] registry_has_factory_supervisor
+[PASS] [S1-registry-folder] registry_has_project_supervisor
+[PASS] [S1-registry-folder] registry_has_worker
+[PASS] [S1-registry-folder] registry_has_openrouter_record
+[PASS] [S1-registry-folder] registry_has_opencode_record
+[PASS] [S1-registry-folder] registry_has_antigravity_record
+[PASS] [S2-dispatch-scoring] handover_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] [S2-dispatch-scoring] handover_has_registry_check
+[PASS] [S2-dispatch-scoring] handover_has_supervisor_selection_check
+[PASS] [S2-dispatch-scoring] handover_has_dispatch_evidence
+[PASS] [S2-dispatch-scoring] handover_has_scoring
+[PASS] [S2-dispatch-scoring] handover_has_independent_scoring_evidence
+[PASS] [S2-dispatch-scoring] handover_has_deploy_link_field
+[PASS] [S2-dispatch-scoring] handover_has_mobile_link_field
+[PASS] [S2-dispatch-scoring] handover_has_crop_check
+[PASS] [S2-dispatch-scoring] report_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/README-DELIVERY.md
+[PASS] [S2-dispatch-scoring] report_has_factory_supervisor
+[PASS] [S2-dispatch-scoring] report_has_project_supervisor
+[PASS] [S2-dispatch-scoring] report_has_worker
+[PASS] [S2-dispatch-scoring] report_has_scoring
+[PASS] [S2-dispatch-scoring] report_has_deploy_link
+[PASS] [S2-dispatch-scoring] report_has_independent_scoring_evidence
+[PASS] [S3-deploy-screenshots] deploy_url_reachable status=200 info=1024 url=https://shen-yang-tw.github.io/orange-cat-stars-catcher/
+[PASS] [S3-deploy-screenshots] mobile_url_reachable status=200 info=1024 url=https://shen-yang-tw.github.io/orange-cat-stars-catcher/
+[PASS] [S3-deploy-screenshots] desktop_screenshot_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/screenshots/desktop-1440x900-start.png
+[PASS] [S3-deploy-screenshots] desktop_screenshot_png size=(1440, 900)
+[PASS] [S3-deploy-screenshots] desktop_screenshot_size_or_aspect actual=1440x900 expected=1440x900 aspect_ok=True
+[PASS] [S3-deploy-screenshots] mobile_screenshot_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/screenshots/mobile-390x844-start.png
+[PASS] [S3-deploy-screenshots] mobile_screenshot_png size=(390, 844)
+[PASS] [S3-deploy-screenshots] mobile_screenshot_size_or_aspect actual=390x844 expected=390x844 aspect_ok=True
+---
+[PASS] all staged hard gates passed
+=== 交付前網頁伺服器檢查 ===
+url: http://192.168.72.119:8765/
+http_status: 200
+info: 1024
+server_reachable: PASS
+report_exists: PASS
+report_mentions_server_started: PASS
+report_mentions_url: PASS
+[PASS] 伺服器已開啟，可提供手機連線。
+
+$ /usr/bin/python3 factory/preflight_registry_check.py --repo-root . --handover projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+
+$ /usr/bin/python3 factory/supervisor_selection_check.py --repo-root . --handover projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+
+$ /usr/bin/python3 factory/spec_gate_check.py --handover projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md --sdd projects/orange-cat-stars-catch-20261229/SDD.md
+
+$ /usr/bin/python3 factory/full_factory_gate.py --repo-root . --project projects/orange-cat-stars-catch-20261229
+
+$ /usr/bin/python3 factory/hardgate_check.py --repo-root . --project projects/orange-cat-stars-catch-20261229 --handover projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md --report projects/orange-cat-stars-catch-20261229/README-DELIVERY.md --deploy-url https://shen-yang-tw.github.io/orange-cat-stars-catcher/ --mobile-url https://shen-yang-tw.github.io/orange-cat-stars-catcher/ --desktop-screenshot projects/orange-cat-stars-catch-20261229/screenshots/desktop-1440x900-start.png --mobile-screenshot projects/orange-cat-stars-catch-20261229/screenshots/mobile-390x844-start.png
+
+$ /usr/bin/python3 factory/server_delivery_check.py --url http://192.168.72.119:8765/ --report projects/orange-cat-stars-catch-20261229/README-DELIVERY.md
+
+=== ENTRY GATE SUMMARY ===
+[PASS] preflight_registry
+[PASS] supervisor_selection
+[PASS] spec_gate
+[PASS] full_factory_gate
+[PASS] delivery_hardgate
+[PASS] server_delivery
+[PASS] all gates passed.

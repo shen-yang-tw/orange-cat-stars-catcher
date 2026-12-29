@@ -1,0 +1,48 @@
+{
+  "url": "https://shen-yang-tw.github.io/orange-cat-stars-catcher/",
+  "checkedAt": "2026-12-29T13:22:05.450Z",
+  "checks": [
+    {
+      "name": "deployed_mobile_title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deployed_no_debug_hook",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deployed_mobile_touch_start",
+      "pass": true,
+      "detail": "start overlay hidden, HUD visible"
+    },
+    {
+      "name": "deployed_mobile_overflow_free",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deployed_mobile_no_console_errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deployed_desktop_mouse_start",
+      "pass": true,
+      "detail": "start overlay hidden, state=playing"
+    },
+    {
+      "name": "deployed_desktop_overflow_free",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deployed_desktop_no_console_errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

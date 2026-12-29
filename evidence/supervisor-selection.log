@@ -7,7 +7,7 @@ factory_supervisor: `openrouter/particle-ai/particle-1:free`
 project_supervisor: `opencode/iceman-free`
 [PASS] supervisors_different_model factory=`openrouter/particle-ai/particle-1:free` project=`opencode/iceman-free`
 [PASS] supervisors_different_family factory_family=`openrouter project_family=iceman
-[PASS] factory_has_status_or_quota **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；已實際執行本專案 SDD 獨立審查（初評 78 分 → 複評 85 分，會話 `ses_d3e1eff13ffeyHvoD
+[PASS] factory_has_status_or_quota **正常**：`SMOKE_OK`（`ses_d3e268948ffeEcYIegyR5iQgqF`，cost 0）；本專案規格閘門 78→85→92→**97 PASS**；最終三閘門 **派工 95／驗收 97／交付 96 PASS、o
 [PASS] project_has_status_or_quota **正常**：`SMOKE_OK 6*7=42`（`ses_d3e35fdb1ffe3vS3VcaDJLBVez`，cost 0）；角色確認回覆正常（`ses_d3e3492e4ffeKIjjKkGmG6qJ8P`，cost 0）。原任 `
 [PASS] factory_has_real_test_evidence
 [PASS] project_has_real_test_evidence

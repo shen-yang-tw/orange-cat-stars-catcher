@@ -1,0 +1,9 @@
+=== 交付前網頁伺服器檢查 ===
+url: http://192.168.72.119:8765/
+http_status: 200
+info: 1024
+server_reachable: PASS
+report_exists: PASS
+report_mentions_server_started: PASS
+report_mentions_url: PASS
+[PASS] 伺服器已開啟，可提供手機連線。

@@ -3,3 +3,6 @@ coverage/
 dist/
 *.tmp
 .DS_Store
+
+evidence/server.log
+evidence/server.pid

@@ -1,0 +1,34 @@
+[PASS] [S1-registry-folder] project_under_projects path=/home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229
+[PASS] [S1-registry-folder] registry_exists /home/shenny/Works/ai-template/factory/supervisor-registry.md
+[PASS] [S1-registry-folder] registry_has_factory_supervisor
+[PASS] [S1-registry-folder] registry_has_project_supervisor
+[PASS] [S1-registry-folder] registry_has_worker
+[PASS] [S1-registry-folder] registry_has_openrouter_record
+[PASS] [S1-registry-folder] registry_has_opencode_record
+[PASS] [S1-registry-folder] registry_has_antigravity_record
+[PASS] [S2-dispatch-scoring] handover_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/HANDOVER-STATE.md
+[PASS] [S2-dispatch-scoring] handover_has_registry_check
+[PASS] [S2-dispatch-scoring] handover_has_supervisor_selection_check
+[PASS] [S2-dispatch-scoring] handover_has_dispatch_evidence
+[PASS] [S2-dispatch-scoring] handover_has_scoring
+[PASS] [S2-dispatch-scoring] handover_has_independent_scoring_evidence
+[PASS] [S2-dispatch-scoring] handover_has_deploy_link_field
+[PASS] [S2-dispatch-scoring] handover_has_mobile_link_field
+[PASS] [S2-dispatch-scoring] handover_has_crop_check
+[PASS] [S2-dispatch-scoring] report_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/README-DELIVERY.md
+[PASS] [S2-dispatch-scoring] report_has_factory_supervisor
+[PASS] [S2-dispatch-scoring] report_has_project_supervisor
+[PASS] [S2-dispatch-scoring] report_has_worker
+[PASS] [S2-dispatch-scoring] report_has_scoring
+[PASS] [S2-dispatch-scoring] report_has_deploy_link
+[PASS] [S2-dispatch-scoring] report_has_independent_scoring_evidence
+[PASS] [S3-deploy-screenshots] deploy_url_reachable status=200 info=1024 url=https://shen-yang-tw.github.io/orange-cat-stars-catcher/
+[PASS] [S3-deploy-screenshots] mobile_url_reachable status=200 info=1024 url=https://shen-yang-tw.github.io/orange-cat-stars-catcher/
+[PASS] [S3-deploy-screenshots] desktop_screenshot_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/screenshots/desktop-1440x900-start.png
+[PASS] [S3-deploy-screenshots] desktop_screenshot_png size=(1440, 900)
+[PASS] [S3-deploy-screenshots] desktop_screenshot_size_or_aspect actual=1440x900 expected=1440x900 aspect_ok=True
+[PASS] [S3-deploy-screenshots] mobile_screenshot_exists /home/shenny/Works/ai-template/projects/orange-cat-stars-catch-20261229/screenshots/mobile-390x844-start.png
+[PASS] [S3-deploy-screenshots] mobile_screenshot_png size=(390, 844)
+[PASS] [S3-deploy-screenshots] mobile_screenshot_size_or_aspect actual=390x844 expected=390x844 aspect_ok=True
+---
+[PASS] all staged hard gates passed

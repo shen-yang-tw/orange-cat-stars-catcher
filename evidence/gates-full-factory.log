@@ -1,0 +1,29 @@
+[PASS] [S1-技術模板] template_PROJECT-BRIEF-TEMPLATE.md
+[PASS] [S1-技術模板] template_SDD-TEMPLATE.md
+[PASS] [S1-技術模板] template_TDD-TEMPLATE.md
+[PASS] [S1-技術模板] template_WORKFLOW-TEMPLATE.md
+[PASS] [S1-技術模板] template_HANDOVER-TEMPLATE.md
+[PASS] [S1-技術模板] project_has_SDD
+[PASS] [S1-技術模板] project_has_TDD
+[PASS] [S1-技術模板] project_has_HANDOVER
+[PASS] [S2-資安弱掃] no_secret_patterns clean
+[PASS] [S2-資安弱掃] no_env_files clean
+[PASS] [S2-資安弱掃] no_external_scripts_or_cdn html_files=2
+[PASS] [S3-CI-CD] workflow_exists count=1
+[PASS] [S3-CI-CD] pages_or_deploy_workflow need GitHub Pages/deploy workflow
+[PASS] [S3-CI-CD] handover_mentions_ci_cd
+[PASS] [S4-效能] index_exists
+[PASS] [S4-效能] index_size_budget bytes=10423 limit=500000
+[PASS] [S4-效能] image_size_budget images=17
+[PASS] [S5-多語系在地化] locale_terms_exists
+[PASS] [S5-多語系在地化] html_lang_zh_hant
+[PASS] [S5-多語系在地化] no_forbidden_mainland_terms clean
+[PASS] [S6-隱私] handover_has_privacy_level
+[PASS] [S6-隱私] no_tracking_scripts no common trackers
+[PASS] [S7-備份還原] handover_has_backup_field
+[PASS] [S7-備份還原] handover_has_restore_or_rollback
+[PASS] [S7-備份還原] project_files_exist
+[PASS] [S8-監控告警] handover_has_monitoring_or_alert
+[PASS] [S8-監控告警] factory_has_alert_rule
+---
+[PASS] full factory gate passed

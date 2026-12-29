@@ -1,0 +1,663 @@
+Verify (lint, tests, security scan, build, E2E)	Set up job	﻿2026-12-29T13:20:26.3872174Z Current runner version: '2.338.2'
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3891830Z ##[group]Runner Image Provisioner
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3892435Z Hosted Compute Agent
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3892867Z Version: 20261207.648
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3893257Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3893688Z Build Date: 2026-12-07T12:11:09Z
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3894131Z Worker ID: {e825c2f3-2683-4dfa-bf9c-3d67d5edafaf}
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3894598Z Region: southcentralus
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3894943Z Cloud: Azure
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3895316Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3896100Z ##[group]Operating System
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3896498Z Ubuntu
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3896881Z 26.04.1
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3897194Z LTS
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3897832Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3898168Z ##[group]Runner Image
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3898557Z Image: ubuntu-26.04
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3898944Z Version: 20261214.36.1
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3899722Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3900760Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3901340Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3902109Z ##[group]GITHUB_TOKEN Permissions
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3903524Z Contents: read
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3903892Z Metadata: read
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3904231Z Pages: write
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3904645Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3906008Z Secret source: Actions
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3906620Z Cache mode: write
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.3907053Z Prepare workflow directory
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.4122730Z Prepare all required actions
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.4170494Z Getting action download info
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.8006127Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.8726626Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:26.9573597Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:27.0298887Z Download action repository 'actions/configure-pages@v5' (SHA:983d7736d9b0ae728b81ab479565c72886d7745b)
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:27.4004436Z Download action repository 'actions/upload-pages-artifact@v3' (SHA:56afc609e74202658d3ffba0e8f6dda462b719fa)
+Verify (lint, tests, security scan, build, E2E)	Set up job	2026-12-29T13:20:27.6970605Z Complete job name: Verify (lint, tests, security scan, build, E2E)
+Verify (lint, tests, security scan, build, E2E)	Checkout	﻿2026-12-29T13:20:27.7583248Z ##[group]Run actions/checkout@v4
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7583835Z with:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7584202Z   repository: shen-yang-tw/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7588624Z   token: ***
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7588916Z   ssh-strict: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7589343Z   ssh-user: git
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7589656Z   persist-credentials: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7590012Z   clean: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7590330Z   sparse-checkout-cone-mode: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7590727Z   fetch-depth: 1
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7591087Z   fetch-tags: false
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7591573Z   show-progress: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7592059Z   lfs: false
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7592481Z   submodules: false
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7593012Z   set-safe-directory: true
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7593606Z   allow-unsafe-pr-checkout: false
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.7594234Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8374200Z Syncing repository: shen-yang-tw/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8376067Z ##[group]Getting Git version info
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8377237Z Working directory is '/home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher'
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8379478Z [command]/usr/bin/git version
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8380115Z git version 2.56.1
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8382006Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8385889Z Temporarily overriding HOME='/home/runner/work/_temp/4af4f799-9486-4209-b9f1-f7fd607dd286' before making global git config changes
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8387113Z Adding repository directory to the temporary git global config as a safe directory
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8388290Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8424031Z Deleting the contents of '/home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher'
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8426517Z ##[group]Initializing the repository
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8433135Z [command]/usr/bin/git init /home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8540424Z hint: Using 'master' as the name for the initial branch. This default branch name
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8542414Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8543964Z hint: to use in all of your new repositories, which will suppress this warning,
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8545390Z hint: call:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8545962Z hint:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8546694Z hint: 	git config --global init.defaultBranch <name>
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8547654Z hint:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8548504Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8550117Z hint: 'development'. The just-created branch can be renamed via this command:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8551260Z hint:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8551869Z hint: 	git branch -m <name>
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8552577Z hint:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8553498Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8555606Z Initialized empty Git repository in /home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher/.git/
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8559067Z [command]/usr/bin/git remote add origin https://github.com/shen-yang-tw/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8606934Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8607605Z ##[group]Disabling automatic garbage collection
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8610711Z [command]/usr/bin/git config --local gc.auto 0
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8641550Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8642119Z ##[group]Setting up auth
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8653017Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.8690542Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9031477Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9061503Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9286538Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9317409Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9539642Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9574344Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9575078Z ##[group]Fetching the repository
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:27.9581224Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cc33c707bf195a9b3406b53a9cfb288c77e8cee7:refs/remotes/origin/main
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4985417Z From https://github.com/shen-yang-tw/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4986543Z  * [new ref]         cc33c707bf195a9b3406b53a9cfb288c77e8cee7 -> origin/main
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4989568Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4990715Z ##[group]Determining the checkout info
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4992022Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.4995434Z [command]/usr/bin/git sparse-checkout disable
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5039915Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5065529Z ##[group]Checking out the ref
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5067184Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5224069Z Switched to a new branch 'main'
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5227857Z branch 'main' set up to track 'origin/main'.
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5233832Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5271589Z [command]/usr/bin/git log -1 --format=%H
+Verify (lint, tests, security scan, build, E2E)	Checkout	2026-12-29T13:20:28.5293398Z cc33c707bf195a9b3406b53a9cfb288c77e8cee7
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	﻿2026-12-29T13:20:28.5542426Z ##[group]Run actions/setup-node@v4
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5543083Z with:
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5543602Z   node-version: 24
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5544136Z   always-auth: false
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5544674Z   check-latest: false
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5548890Z   token: ***
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.5549479Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.6552076Z Found in cache @ /opt/hostedtoolcache/node/24.24.0/x64
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.6556163Z (node:2137) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.6558287Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:28.6560437Z ##[group]Environment details
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:30.7597338Z node: v24.24.0
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:30.7597625Z npm: 11.21.3
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:30.7597747Z yarn: 1.22.22
+Verify (lint, tests, security scan, build, E2E)	Setup Node.js	2026-12-29T13:20:30.7598355Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	﻿2026-12-29T13:20:30.7712831Z ##[group]Run npm run lint
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.7713061Z [36;1mnpm run lint[0m
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.7751600Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.7751780Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.8832238Z 
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.8835910Z > orange-cat-stars-catch@1.0.0 lint
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.8836190Z > node scripts/lint.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.8836290Z 
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.9355704Z [PASS] js_syntax:src/audio.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.9549831Z [PASS] js_syntax:src/engine.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.9760445Z [PASS] js_syntax:src/i18n.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:30.9961620Z [PASS] js_syntax:src/main.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.0165668Z [PASS] js_syntax:src/renderer.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.0364923Z [PASS] js_syntax:src/storage.js
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.0558143Z [PASS] js_syntax:scripts/build.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.0762371Z [PASS] js_syntax:scripts/cdp.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.0965487Z [PASS] js_syntax:scripts/coverage.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.1170691Z [PASS] js_syntax:scripts/e2e.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.1364191Z [PASS] js_syntax:scripts/lint.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.1564382Z [PASS] js_syntax:scripts/security-scan.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.1770817Z [PASS] js_syntax:tests/a11y.test.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.1972395Z [PASS] js_syntax:tests/engine.test.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2157885Z [PASS] js_syntax:tests/i18n.test.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2344869Z [PASS] js_syntax:tests/storage.test.mjs
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2345580Z [PASS] css_braces_balanced {=152 }=152
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2346296Z [PASS] css_parens_balanced (=200 )=200
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2346616Z [PASS] css_no_import
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2346849Z [PASS] css_no_external_url
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2347131Z [PASS] css_no_expression
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2347369Z [PASS] css_has_focus_visible
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2347655Z [PASS] css_has_reduced_motion
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2348434Z [PASS] html_lang_zh_hant
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2348855Z [PASS] html_single_h1
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2349236Z [PASS] html_has_viewport
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2349459Z [PASS] html_buttons_typed
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2349950Z [PASS] html_no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2350226Z [PASS] html_has_noscript
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2350446Z [PASS] html_has_h1_title
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2351386Z [PASS] manifest_parses 橘貓接星星
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2351622Z [PASS] manifest_has_icons
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2351889Z [PASS] manifest_display_standalone
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2352141Z [PASS] manifest_lang_zh_hant
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2352339Z ---
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2352476Z lint: 34/34 passed
+Verify (lint, tests, security scan, build, E2E)	Lint (zero-dependency static checks)	2026-12-29T13:20:31.2352681Z [PASS] lint passed
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	﻿2026-12-29T13:20:31.2512740Z ##[group]Run npm run test:coverage
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.2513121Z [36;1mnpm run test:coverage[0m
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.2550542Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.2550710Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.5301706Z 
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.5302551Z > orange-cat-stars-catch@1.0.0 test:coverage
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.5302973Z > node scripts/coverage.mjs
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.5303509Z 
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8179361Z ✔ A11Y-1 色票對比：一般文字 ≥4.5:1、大字與 UI 元件 ≥3:1 (3.263357ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8180022Z ✔ A11Y-6 焦點可視樣式與 reduced-motion 規則存在 (0.300405ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8180504Z ✔ CSP meta 與安全結構：完整生效指令、無 inline script/style/事件屬性 (0.618255ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8181122Z ✔ HTML 無障礙結構：dialog 語意、aria 標籤、按鈕型別、hidden overlay、live region (0.388057ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8181679Z ✔ mulberry32：固定 seed 可重現、值域 [0,1)、不同 seed 不同 (2.372859ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8182198Z ✔ computeGeometry：390×844 與 1440×900 數值符合 SDD 附錄 A (0.252422ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8182621Z ✔ comboMultiplier：每 4 顆升 1 倍，最高 ×5 (0.097558ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8183144Z ✔ levelForCaught：每 12 顆升 1 級，最高 8 級 (0.096135ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8183531Z ✔ spawnInterval：抖動範圍與 level 8 下限 0.36 (0.221835ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8183917Z ✔ fallSpeed：線性成長、上限 430、各類倍率 (0.117087ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8184312Z ✔ rollItemType：彩虹門檻、前 4 秒無烏雲、烏雲上限、愛心條件與冷卻 (0.200374ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8184725Z ✔ makeItem：半徑、速度、x 邊界與 y 起始位置 (1.379617ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8185130Z ✔ resolveCollision：命中帶邊界等值、上界外、下界外與橫向範圍 (0.25108ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8185631Z ✔ 普通星接住：+10、+10、+10、+20（combo 4 起 ×2）與事件內容 (0.626487ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8186044Z ✔ 計分倍率邊界：combo 8→×3、12→×4、16→×5、20 仍 ×5 (0.223548ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8186518Z ✔ 彩虹星：接住時 combo+1、+50×倍率、caughtTotal+1、maxCombo 更新 (0.448588ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8186952Z ✔ 漏接彩虹星／愛心與烏雲通過：不扣命、不動 combo 與 maxCombo (0.189547ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8187408Z ✔ 漏接普通星：扣 1 命、combo=0、missed+1、事件 miss；maxCombo 保留 (0.195045ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8187865Z ✔ 撞到烏雲：扣 1 命、combo=0、事件 cloudHit、無分數 (0.121954ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8188357Z ✔ 愛心：缺命補 1 命不加分不動 combo／maxCombo；滿命注入僅 resolved 不發事件 (0.149936ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8188939Z ✔ 第 3 次扣命 → ending 0.55 秒；期間不計分不扣命，結束才 over 並發 gameover (0.273143ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8189608Z ✔ ending 於 hidden 時由主迴圈略過 updateGame，endingTimer 凍結（引擎不自行遞減） (0.17195ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8190131Z ✔ 同幀排序：y 大者先、同 y 則 id 小者先；生命歸零即停止後續結算 (0.220884ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8190640Z ✔ 防穿隧：最大速度 430×s（s=1.15）＋dt=0.05 仍至少一幀命中，且只結算一次 (0.199953ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8191042Z ✔ 同一物件多幀停留命中帶僅結算一次 (0.184329ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8191430Z ✔ catchY-10 上方未命中不扣命、不結算；catchY+26.01 才漏接 (0.177279ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8191845Z ✔ 生成上限：同時最多 14 個未結算物件；有空位才補 (0.228797ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8192299Z ✔ 升級：第 12 顆觸發 levelUp{level:2}；84 顆後維持 8 級且不再升級 (0.21808ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8192756Z ✔ 固定 seed 生成序列可重現；不同 seed 不同；再開新局相同 seed 重置序列 (2.951455ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8193367Z ✔ 愛心 18 秒冷卻整合：生成愛心後更新 lastHeartAt，18 秒內不再生成 (0.155014ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8193905Z ✔ 暫停凍結：togglePause 後 updateGame 不改變任何計時、位置與事件；resumeGame 恢復 (0.328337ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8194339Z ✔ dt 夾制：dt=5 秒只推進 0.05 秒；負值與 NaN 不推進 (0.119551ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8195248Z ✔ 貓移動：setTargetX 夾制、平滑跟隨、收斂；nudgeTarget 鍵盤移動；暫停無效 (0.305101ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8195721Z ✔ returnToReady 與 resizeGame：重設狀態、重新計算場地並夾制貓位置 (0.271781ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8196241Z ✔ qualityStep：低於 50fps 連續 2 個窗口降粒子至 0.35；連續 3 秒 ≥58fps 恢復 (0.490682ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8196971Z ✔ 事件生命週期：每幀清空、舊事件陣列不被改動、paused/ready/over 無事件、startGame 清空 (0.189467ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8197437Z ✔ STRINGS：支系與必要鍵齊全，全部為非空字串 (2.799375ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8197693Z ✔ t：插值純文字、不解析 HTML，缺鍵回退與回傳鍵名 (0.287615ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8198107Z ✔ resolveLocale：?lang= 僅接受支援語系，zh 開頭用 zh-TW，其餘回退 zh-TW (0.829915ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8198366Z ✔ sanitizeBest：非法與邊界值安全夾制 (1.403643ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8198577Z ✔ parseMuted：只有 1／true 視為靜音 (0.086561ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8198828Z ✔ createSafeStorage：正常讀寫、損毀資料回預設、最高分夾制 (0.303579ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8199331Z ✔ createSafeStorage：getItem／setItem 丟例外時降級記憶體 fallback 不崩潰 (0.158961ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8199649Z ✔ createSafeStorage：沒有 provider 時使用記憶體 fallback (0.079821ms)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8199887Z ℹ tests 44
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200012Z ℹ suites 0
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200133Z ℹ pass 44
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200254Z ℹ fail 0
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200377Z ℹ cancelled 0
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200506Z ℹ skipped 0
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200629Z ℹ todo 0
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200792Z ℹ duration_ms 152.197323
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8200955Z ℹ start of coverage report
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8201252Z ℹ ------------------------------------------------------------
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8201524Z ℹ file        | line % | branch % | funcs % | uncovered lines
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8201791Z ℹ ------------------------------------------------------------
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8202022Z ℹ src         |        |          |         | 
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8202244Z ℹ  engine.js  | 100.00 |    89.36 |  100.00 | 
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8202466Z ℹ  i18n.js    |  97.75 |    96.00 |  100.00 | 63-64
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8202697Z ℹ  storage.js |  92.31 |   100.00 |   90.91 | 24-30
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8202952Z ℹ ------------------------------------------------------------
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8203183Z ℹ all files   |  98.77 |    92.04 |   98.00 | 
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8203419Z ℹ ------------------------------------------------------------
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8203619Z ℹ end of coverage report
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8203785Z --- engine.js coverage ---
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8204064Z lines: 550/550 = 100.00% (門檻 ≥90%)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8204292Z branches: 126/141 = 89.36% (門檻 ≥85%)
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8204459Z functions: 35/35 = 100.00%
+Verify (lint, tests, security scan, build, E2E)	Unit tests + engine coverage gate	2026-12-29T13:20:31.8204639Z [PASS] 測試與 engine.js 覆蓋率門檻通過
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	﻿2026-12-29T13:20:31.8311987Z ##[group]Run npm run scan
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.8312188Z [36;1mnpm run scan[0m
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.8342529Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.8342686Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9091222Z 
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9092005Z > orange-cat-stars-catch@1.0.0 scan
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9092438Z > node scripts/security-scan.mjs
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9092613Z 
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9348275Z [PASS] secrets_zero_hits scanned=10 hits=0
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9359671Z [PASS] sast_zero_hits rules=7 hits=0
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9361229Z [PASS] localstorage_contained:src/audio.js 僅 storage.js 可存取 localStorage
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9361788Z [PASS] localstorage_contained:src/engine.js 僅 storage.js 可存取 localStorage
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9362455Z [PASS] localstorage_contained:src/i18n.js 僅 storage.js 可存取 localStorage
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9363135Z [PASS] localstorage_contained:src/main.js 僅 storage.js 可存取 localStorage
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9364591Z [PASS] localstorage_contained:src/renderer.js 僅 storage.js 可存取 localStorage
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9365433Z [PASS] html_no_inline_script
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9367427Z [PASS] html_no_inline_event_handlers
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9368012Z [PASS] html_no_inline_style_attr
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9368449Z [PASS] html_no_iframe
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9368799Z [PASS] html_no_object_embed
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9369051Z [PASS] html_no_form
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9369592Z [PASS] html_no_external_links
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9369982Z [PASS] html_no_external_resources
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9370339Z [PASS] html_no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9370670Z [PASS] csp_meta_present
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9370965Z [PASS] csp_required_directives directives=10
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9371257Z [PASS] csp_no_unsafe
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9371927Z [PASS] csp_no_ignored_directives_in_meta meta 無效指令不放入，改以零嵌入補償並記錄 HANDOVER
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9372804Z [PASS] js_no_external_url:src/audio.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9373344Z [PASS] js_no_external_url:src/engine.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9373740Z [PASS] js_no_external_url:src/i18n.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9374592Z [PASS] js_no_external_url:src/main.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9380378Z [PASS] js_no_external_url:src/renderer.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9380725Z [PASS] js_no_external_url:src/storage.js
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9421941Z [PASS] css_no_import:src/styles.css
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9422747Z [PASS] css_no_external_url:src/styles.css
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9423054Z [PASS] svg_no_external_url:icon.svg
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9423318Z [PASS] manifest_icons_local
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9423575Z [PASS] manifest_no_external_start
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9423883Z [PASS] sca_runtime_dependencies_zero runtime=0 dev=0
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:31.9424181Z [PASS] sca_dist_no_node_modules
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:32.8634246Z [PASS] sca_npm_ls_omit_dev_empty deps=0
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:32.8635062Z [PASS] sca_no_lockfile_external 零外部套件，無須下載供應鏈
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:32.8908016Z ---
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:32.8908583Z security-scan: 35/35 checks passed; files=10
+Verify (lint, tests, security scan, build, E2E)	Security scan (secrets, SAST, CSP, SCA)	2026-12-29T13:20:32.8909064Z [PASS] security scan passed (0 HIGH)
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	﻿2026-12-29T13:20:32.9415660Z ##[group]Run npm run build
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:32.9416040Z [36;1mnpm run build[0m
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:32.9451768Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:32.9451939Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0136114Z 
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0136760Z > orange-cat-stars-catch@1.0.0 build
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0137153Z > node scripts/build.mjs
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0137295Z 
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0367918Z [PASS] hygiene:.nojekyll 0 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0369497Z [PASS] hygiene:icon.svg 4023 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0370056Z [PASS] hygiene:icons/apple-touch-icon.png 8565 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0370379Z [PASS] hygiene:icons/icon-192.png 8159 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0379566Z [PASS] hygiene:icons/icon-512.png 21038 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0389780Z [PASS] hygiene:index.html 10423 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0399832Z [PASS] hygiene:manifest.webmanifest 828 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400030Z [PASS] hygiene:src/audio.js 5175 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400213Z [PASS] hygiene:src/engine.js 16066 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400456Z [PASS] hygiene:src/i18n.js 3650 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400623Z [PASS] hygiene:src/main.js 18727 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400797Z [PASS] hygiene:src/renderer.js 49904 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0400973Z [PASS] hygiene:src/storage.js 2259 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0401151Z [PASS] hygiene:src/styles.css 19709 bytes
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0401344Z [PASS] index_size_budget bytes=10423 limit=40000
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0401555Z [PASS] dist_total_budget bytes=168526 limit=250000
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0401741Z [PASS] dist_has_no_node_modules
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0401902Z [PASS] dist_has_no_source_maps
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402050Z [PASS] dist_has_no_tests
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402194Z --- dist listing ---
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402336Z       0  .nojekyll
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402483Z    4023  icon.svg
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402625Z    8565  icons/apple-touch-icon.png
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402779Z    8159  icons/icon-192.png
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0402915Z   21038  icons/icon-512.png
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403041Z   10423  index.html
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403169Z     828  manifest.webmanifest
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403311Z    5175  src/audio.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403434Z   16066  src/engine.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403554Z    3650  src/i18n.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403672Z   18727  src/main.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403791Z   49904  src/renderer.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0403918Z    2259  src/storage.js
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0404046Z   19709  src/styles.css
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0404198Z total: 168526 bytes (164.6 KB)
+Verify (lint, tests, security scan, build, E2E)	Build dist and size budgets	2026-12-29T13:20:33.0404367Z [PASS] build completed and budgets passed
+Verify (lint, tests, security scan, build, E2E)	Chrome availability check (fail-closed)	﻿2026-12-29T13:20:33.0487549Z ##[group]Run google-chrome --version
+Verify (lint, tests, security scan, build, E2E)	Chrome availability check (fail-closed)	2026-12-29T13:20:33.0487755Z [36;1mgoogle-chrome --version[0m
+Verify (lint, tests, security scan, build, E2E)	Chrome availability check (fail-closed)	2026-12-29T13:20:33.0517695Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Chrome availability check (fail-closed)	2026-12-29T13:20:33.0517972Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Chrome availability check (fail-closed)	2026-12-29T13:20:34.2050238Z Google Chrome 159.0.8154.58 
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	﻿2026-12-29T13:20:34.2409915Z ##[group]Run python3 -m http.server 8765 --bind 127.0.0.1 --directory dist > /tmp/static-server.log 2>&1 &
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2410357Z [36;1mpython3 -m http.server 8765 --bind 127.0.0.1 --directory dist > /tmp/static-server.log 2>&1 &[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2410617Z [36;1mfor i in $(seq 1 40); do[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2410826Z [36;1m  if curl -fsS http://127.0.0.1:8765/ >/dev/null; then exit 0; fi[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2411031Z [36;1m  sleep 0.25[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2411153Z [36;1mdone[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2411278Z [36;1mcat /tmp/static-server.log[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2411423Z [36;1mexit 1[0m
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2442298Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2442462Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Start local static server for E2E	2026-12-29T13:20:34.2586356Z curl: (7) Failed to connect to 127.0.0.1 port 8765 after 0 ms: Could not connect to server
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	﻿2026-12-29T13:20:34.5239417Z ##[group]Run npm run e2e
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5239642Z [36;1mnpm run e2e[0m
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5269509Z shell: /usr/bin/bash -e {0}
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5269651Z env:
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5269784Z   E2E_BASE_URL: http://127.0.0.1:8765
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5269939Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5935887Z 
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5936519Z > orange-cat-stars-catch@1.0.0 e2e
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5936785Z > node scripts/e2e.mjs
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.5936880Z 
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:34.6180165Z E2E base: http://127.0.0.1:8765
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9233049Z [PASS] mobile:initial_ready
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9233833Z [PASS] mobile:audio_not_initialized_before_gesture contexts=0 unlocked=false
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9234430Z [PASS] mobile:viewport_390x844 {"width":390,"height":844,"dpr":1}
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9335505Z [PASS] mobile:lang_zh_hant
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9341489Z [PASS] mobile:hud_hidden_on_start
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9364076Z [PASS] mobile-start:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9364724Z [PASS] mobile-start:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9365631Z [PASS] mobile-start:card_inside_viewport card=14,26→376,539 viewport=390x844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9366259Z [PASS] mobile-start:card_no_internal_overflow scroll=360x511 client=360x511
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9366744Z [PASS] mobile-start:touch_targets_ge_44 buttons=2 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9367087Z [PASS] mobile-start:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:40.9367434Z [PASS] mobile:start_title_visible h1=橘貓接星星
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:41.3669620Z [PASS] mobile-start:focus_trap focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:41.7932006Z [PASS] mobile:start_by_real_touch
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:41.7932492Z [PASS] mobile:audio_unlocked_once contexts=1 unlocked=true
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:41.7940182Z [PASS] mobile:hud_visible_after_start
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:41.7943895Z [PASS] mobile:hint_visible_at_start
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:47.8361378Z [PASS] mobile:touch_catch_and_score caught=2 score=20 combo=2 mode=drag
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:47.8364872Z [PASS] mobile:hud_score_matches_state
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:47.8368394Z [PASS] mobile:hint_hidden_after_drag
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3863035Z [PASS] mobile:pause_overlay_shown lives=3 score=20
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3868776Z [PASS] mobile:pause_hud_inert
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3912985Z [PASS] mobile-pause:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3914051Z [PASS] mobile-pause:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3914848Z [PASS] mobile-pause:card_inside_viewport card=14,237→376,607 viewport=390x844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3915330Z [PASS] mobile-pause:card_no_internal_overflow scroll=360x368 client=360x368
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3915784Z [PASS] mobile-pause:touch_targets_ge_44 buttons=6 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.3916142Z [PASS] mobile-pause:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:48.8186553Z [PASS] mobile-pause:focus_trap focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:49.5481168Z [PASS] mobile:pause_freezes_elapsed_and_cat elapsed 6.2998→6.2998
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:49.5482124Z [PASS] mobile:lifecycle_single_raf_listeners_audio raf=1 listeners=1 audio=1
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:49.9817797Z [PASS] mobile:resume_continues elapsed=6.600
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:52.7214371Z [PASS] mobile:gameover_reached state=over lives=0 elapsed=8.73
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1432344Z [PASS] mobile:gameover_focus_replay
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1443901Z [PASS] mobile-gameover:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1444507Z [PASS] mobile-gameover:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1445301Z [PASS] mobile-gameover:card_inside_viewport card=14,189→376,655 viewport=390x844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1445802Z [PASS] mobile-gameover:card_no_internal_overflow scroll=360x463 client=360x463
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1446262Z [PASS] mobile-gameover:touch_targets_ge_44 buttons=4 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1446615Z [PASS] mobile-gameover:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1451511Z [PASS] mobile:result_stats_match score=20 caught=2 combo=2 level=1
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1452007Z [PASS] mobile:new_record_and_storage score=20 best=20 stored=20 badgeHidden=false
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.1458915Z [PASS] mobile:live_region_announces_gameover 遊戲結束，本局 20 分，新紀錄！
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.4030238Z [PASS] mobile-gameover:focus_trap focusables=2 seq=overHomeBtn>replayBtn>overHomeBtn
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.7911560Z [PASS] mobile:replay_resets_state elapsed=0.167
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:53.7912025Z [PASS] mobile:replay_lifecycle_reset raf=1 listeners=1 audio=1 particles=0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7584396Z [PASS] mobile:home_returns_to_start
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7589563Z [PASS] mobile:start_best_updated
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7598736Z [PASS] mobile-home-again:no_horizontal_overflow scrollWidth=390/390 innerWidth=390
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7599520Z [PASS] mobile-home-again:no_vertical_overflow scrollHeight=844/844 innerHeight=844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7600246Z [PASS] mobile-home-again:card_inside_viewport card=14,26→376,539 viewport=390x844
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7600644Z [PASS] mobile-home-again:card_no_internal_overflow scroll=360x511 client=360x511
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7600962Z [PASS] mobile-home-again:touch_targets_ge_44 buttons=2 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:54.7601309Z [PASS] mobile-home-again:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:55.2983174Z [PASS] mobile:best_persists_after_reload best=20
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:20:55.2983632Z [PASS] mobile:audio_resets_on_new_page
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5377750Z [PASS] mobile:performance_soft_gate avgFps=60.16 p95=16.8ms worst=16.8ms frames=300 attempts=1
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5382627Z [PASS] mobile:network_same_origin requests=33 external=
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5383067Z [PASS] mobile:no_mixed_content mixed=0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5383422Z [PASS] mobile:no_http_errors
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5383772Z [PASS] mobile:no_network_failures
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5384107Z [PASS] mobile:zero_console_errors
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:01.5420557Z [PASS] mobile:performance_resources_same_origin resources=10 external=0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5689046Z [PASS] desktop:initial_ready
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5689656Z [PASS] desktop:viewport_1440x900 {"width":1440,"height":900,"dpr":1}
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5690097Z [PASS] desktop:audio_not_initialized_before_gesture
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5704630Z [PASS] desktop-start:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5705515Z [PASS] desktop-start:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5706565Z [PASS] desktop-start:card_inside_viewport card=494,26→946,566 viewport=1440x900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5707304Z [PASS] desktop-start:card_no_internal_overflow scroll=450x538 client=450x538
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5707919Z [PASS] desktop-start:touch_targets_ge_44 buttons=2 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5708418Z [PASS] desktop-start:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.5708863Z [PASS] desktop:start_title_visible card=452x540
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:02.8812457Z [PASS] desktop-start:focus_trap focusables=2 seq=card-sound js-sound>startBtn>card-sound js-sound
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:03.3849927Z [PASS] desktop:start_by_real_mouse contexts=1 unlocked=true
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:08.8692916Z [PASS] desktop:play_catch_and_score caught=1 score=10 combo=1
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:08.8708258Z [PASS] desktop:hud_score_matches_state
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:08.8733559Z [PASS] desktop:hint_hidden_after_mouse
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:08.8734165Z [PASS] desktop:performance_soft_gate avgFps=60.16 p95=16.7ms worst=16.8ms frames=300 attempts=1
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6026702Z [PASS] desktop-pause:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6027356Z [PASS] desktop-pause:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6028277Z [PASS] desktop-pause:card_inside_viewport card=520,258→920,642 viewport=1440x900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6028694Z [PASS] desktop-pause:card_no_internal_overflow scroll=398x382 client=398x382
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6029000Z [PASS] desktop-pause:touch_targets_ge_44 buttons=6 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:09.6029456Z [PASS] desktop-pause:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:10.0336052Z [PASS] desktop-pause:focus_trap focusables=4 seq=restartBtn>homeBtn>btn btn-ghost btn-sound js-sound>resumeBtn>restartBtn
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:10.7236895Z [PASS] desktop:pause_freezes_elapsed elapsed 5.8998→5.8998
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:10.7243058Z [PASS] desktop:pause_hud_inert
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:12.4015824Z [PASS] desktop:keyboard_arrows_move_cat targetX 575→424→733
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2760885Z [PASS] desktop:home_returns_to_start
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2768751Z [PASS] desktop:start_best_updated
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2778448Z [PASS] desktop-home-again:no_horizontal_overflow scrollWidth=1440/1440 innerWidth=1440
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2779274Z [PASS] desktop-home-again:no_vertical_overflow scrollHeight=900/900 innerHeight=900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2780106Z [PASS] desktop-home-again:card_inside_viewport card=494,26→946,566 viewport=1440x900
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2780637Z [PASS] desktop-home-again:card_no_internal_overflow scroll=450x538 client=450x538
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2781164Z [PASS] desktop-home-again:touch_targets_ge_44 buttons=2 min=44.0x44.0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.2781573Z [PASS] desktop-home-again:no_forbidden_terms
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:13.7782368Z [PASS] desktop:production_has_no_debug_hook
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.0955310Z [PASS] desktop:production_playable_without_debug
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.5600849Z [PASS] desktop:production_pause_overlay
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6024990Z [PASS] desktop:network_same_origin requests=23 external=
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6025462Z [PASS] desktop:no_mixed_content mixed=0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6025740Z [PASS] desktop:no_http_errors
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6026011Z [PASS] desktop:no_network_failures
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6026290Z [PASS] desktop:zero_console_errors
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.6058667Z [PASS] desktop:performance_resources_same_origin resources=10 external=0
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.7927714Z [PASS] sizes:index_le_40kb index=10423
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.7928149Z [PASS] sizes:dist_total_le_250kb total=168526
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.7940058Z ---
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.7940374Z E2E: 108/108 checks passed; screenshots=7
+Verify (lint, tests, security scan, build, E2E)	Chrome E2E (mobile 390x844 touch + desktop 1440x900 + a11y + network + perf)	2026-12-29T13:21:14.7940696Z [PASS] E2E passed
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	﻿2026-12-29T13:21:14.8117628Z ##[group]Run actions/upload-artifact@v4
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8117804Z with:
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8117933Z   name: verification-evidence
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118095Z   path: evidence/
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	screenshots/
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	coverage/lcov.info
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118271Z   if-no-files-found: warn
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118404Z   compression-level: 6
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118530Z   overwrite: false
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118658Z   include-hidden-files: false
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.8118795Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9244148Z (node:3254) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9245522Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9342520Z Multiple search paths detected. Calculating the least common ancestor of all paths
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9344460Z The least common ancestor is /home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher. This will be the root directory of the artifact
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9345535Z With the provided path, there will be 58 files uploaded
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9348484Z Artifact name is valid!
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:14.9348770Z Root directory input is valid!
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.2432956Z Beginning upload of artifact content to blob storage
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.3433110Z (node:3254) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.7600561Z Uploaded bytes 2798957
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.8009333Z Finished uploading artifact content to blob storage!
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.8010090Z SHA256 digest of uploaded artifact zip is b0c178f4d23799e65b60501cf333d650179131c44accff604b2ed83999844e89
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:15.8011192Z Finalizing artifact upload
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:16.1526560Z Artifact verification-evidence.zip successfully finalized. Artifact ID 18148232444
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:16.1527504Z Artifact verification-evidence has been successfully uploaded! Final size is 2798957 bytes. Artifact ID is 18148232444
+Verify (lint, tests, security scan, build, E2E)	Upload verification evidence	2026-12-29T13:21:16.1533601Z Artifact download URL: https://github.com/shen-yang-tw/orange-cat-stars-catcher/actions/runs/52529385188/artifacts/18148232444
+Verify (lint, tests, security scan, build, E2E)	Configure GitHub Pages	﻿2026-12-29T13:21:16.1685271Z ##[group]Run actions/configure-pages@v5
+Verify (lint, tests, security scan, build, E2E)	Configure GitHub Pages	2026-12-29T13:21:16.1685555Z with:
+Verify (lint, tests, security scan, build, E2E)	Configure GitHub Pages	2026-12-29T13:21:16.1687008Z   token: ***
+Verify (lint, tests, security scan, build, E2E)	Configure GitHub Pages	2026-12-29T13:21:16.1687216Z   enablement: false
+Verify (lint, tests, security scan, build, E2E)	Configure GitHub Pages	2026-12-29T13:21:16.1687415Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	﻿2026-12-29T13:21:16.5482730Z ##[group]Run actions/upload-pages-artifact@v3
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5483051Z with:
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5483249Z   path: dist
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5483436Z   name: github-pages
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5483696Z   retention-days: 1
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5483906Z env:
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5484106Z   GITHUB_PAGES: true
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5484307Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5525857Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5542992Z ##[group]Run echo ::group::Archive artifact
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5543206Z [36;1mecho ::group::Archive artifact[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5543358Z [36;1mtar \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5543505Z [36;1m  --dereference --hard-dereference \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5543680Z [36;1m  --directory "$INPUT_PATH" \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5543852Z [36;1m  -cvf "$RUNNER_TEMP/artifact.tar" \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5544015Z [36;1m  --exclude=.git \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5544161Z [36;1m  --exclude=.github \[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5544297Z [36;1m  .[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5544450Z [36;1mecho ::endgroup::[0m
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5584479Z shell: /usr/bin/sh -e {0}
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5584623Z env:
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5584745Z   GITHUB_PAGES: true
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5584871Z   INPUT_PATH: dist
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5584993Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5632814Z ##[group]Archive artifact
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5646008Z ./
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5646234Z ./index.html
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5646450Z ./.nojekyll
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5646662Z ./manifest.webmanifest
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5646883Z ./icons/
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5647103Z ./icons/apple-touch-icon.png
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5647348Z ./icons/icon-512.png
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5647570Z ./icons/icon-192.png
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5647762Z ./src/
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5647947Z ./src/renderer.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5648138Z ./src/i18n.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5648326Z ./src/styles.css
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5648515Z ./src/audio.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5648698Z ./src/storage.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5648893Z ./src/engine.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5649071Z ./src/main.js
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5649397Z ./icon.svg
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5651574Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5660534Z ##[end-action id=__actions_upload-pages-artifact.__run;outcome=success;conclusion=success;duration_ms=13]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5663030Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_2]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5666197Z ##[end-action id=__actions_upload-pages-artifact.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5667805Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_3]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5669968Z ##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5671002Z ##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5705374Z ##[group]Run actions/upload-artifact@v4
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5705537Z with:
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5705657Z   name: github-pages
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5705813Z   path: /home/runner/work/_temp/artifact.tar
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5705977Z   retention-days: 1
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706112Z   if-no-files-found: error
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706253Z   compression-level: 6
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706379Z   overwrite: false
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706509Z   include-hidden-files: false
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706652Z env:
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706764Z   GITHUB_PAGES: true
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.5706892Z ##[endgroup]
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.6836732Z (node:3280) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.6837224Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.6867995Z With the provided path, there will be 1 file uploaded
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.6871449Z Artifact name is valid!
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.6872055Z Root directory input is valid!
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.9602163Z Beginning upload of artifact content to blob storage
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:16.9749604Z (node:3280) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.1635414Z Uploaded bytes 74755
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.2033110Z Finished uploading artifact content to blob storage!
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.2033768Z SHA256 digest of uploaded artifact zip is 4cc1f7e0f6211ab54dafce7c21b369ca71fbe5819a81aa42b320d0581e5c4c42
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.2034730Z Finalizing artifact upload
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.6036773Z Artifact github-pages.zip successfully finalized. Artifact ID 18147757172
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.6037354Z Artifact github-pages has been successfully uploaded! Final size is 74755 bytes. Artifact ID is 18147757172
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.6041991Z Artifact download URL: https://github.com/shen-yang-tw/orange-cat-stars-catcher/actions/runs/52529385188/artifacts/18147757172
+Verify (lint, tests, security scan, build, E2E)	Upload Pages artifact	2026-12-29T13:21:17.6154645Z ##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=1048]
+Verify (lint, tests, security scan, build, E2E)	Post Setup Node.js	﻿2026-12-29T13:21:17.6235620Z Post job cleanup.
+Verify (lint, tests, security scan, build, E2E)	Post Setup Node.js	2026-12-29T13:21:17.7075296Z (node:3293) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Verify (lint, tests, security scan, build, E2E)	Post Setup Node.js	2026-12-29T13:21:17.7075976Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	﻿2026-12-29T13:21:17.7252456Z Post job cleanup.
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7855565Z [command]/usr/bin/git version
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7891284Z git version 2.56.1
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7914789Z Temporarily overriding HOME='/home/runner/work/_temp/cb5218c8-4725-4785-855d-d1193b90784d' before making global git config changes
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7915715Z Adding repository directory to the temporary git global config as a safe directory
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7918027Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/orange-cat-stars-catcher/orange-cat-stars-catcher
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7954563Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.7986382Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8271617Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8311293Z http.https://github.com/.extraheader
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8331791Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8432126Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8679880Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Verify (lint, tests, security scan, build, E2E)	Post Checkout	2026-12-29T13:21:17.8709955Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Verify (lint, tests, security scan, build, E2E)	Complete job	﻿2026-12-29T13:21:17.9045141Z Cleaning up orphan processes
+Verify (lint, tests, security scan, build, E2E)	Complete job	2026-12-29T13:21:17.9334869Z Terminate orphan process: pid (2419) (python3)
+Verify (lint, tests, security scan, build, E2E)	Complete job	2026-12-29T13:21:17.9396213Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/configure-pages@v5, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Deploy GitHub Pages	Set up job	﻿2026-12-29T13:21:27.7648913Z Current runner version: '2.338.2'
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7665421Z ##[group]Runner Image Provisioner
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7665952Z Hosted Compute Agent
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7666358Z Version: 20261207.648
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7666804Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7667217Z Build Date: 2026-12-07T12:11:09Z
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7667668Z Worker ID: {2ae9a2d0-27b3-4098-9e5d-205c3dd5d71c}
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7668115Z Region: centralus
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7668470Z Cloud: Azure
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7668835Z ##[endgroup]
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7669570Z ##[group]Operating System
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7669969Z Ubuntu
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7670284Z 26.04.1
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7670583Z LTS
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7670988Z ##[endgroup]
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7671312Z ##[group]Runner Image
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7671692Z Image: ubuntu-26.04
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7672035Z Version: 20261214.36.1
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7672615Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7673756Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7674336Z ##[endgroup]
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7675015Z ##[group]GITHUB_TOKEN Permissions
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7676226Z Contents: read
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7676566Z Metadata: read
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7676887Z Pages: write
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7677260Z ##[endgroup]
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7678717Z Secret source: Actions
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7679339Z Cache mode: write
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7679838Z Prepare workflow directory
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7921376Z Prepare all required actions
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:27.7964708Z Getting action download info
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:28.0928558Z Download action repository 'actions/deploy-pages@v4' (SHA:d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e)
+Deploy GitHub Pages	Set up job	2026-12-29T13:21:28.6502575Z Complete job name: Deploy GitHub Pages
+Deploy GitHub Pages	Deploy to GitHub Pages	﻿2026-12-29T13:21:28.7070200Z ##[group]Run actions/deploy-pages@v4
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7070662Z with:
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7072914Z   token: ***
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7073365Z   timeout: 600000
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7073700Z   error_count: 10
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7073959Z   reporting_interval: 5000
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7074243Z   artifact_name: github-pages
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7074532Z   preview: false
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.7074891Z ##[endgroup]
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.8293696Z (node:1984) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.8295209Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:28.9809497Z Fetching artifact metadata for "github-pages" in this workflow run
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1708698Z Found 2 artifact(s)
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1718747Z Creating Pages deployment with payload:
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1719365Z {
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1719748Z 	"artifact_id": 18147757172,
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1720363Z 	"pages_build_version": "cc33c707bf195a9b3406b53a9cfb288c77e8cee7",
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1762906Z 	"oidc_token": "***"
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.1763571Z }
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:29.8077135Z Created deployment for cc33c707bf195a9b3406b53a9cfb288c77e8cee7, ID: cc33c707bf195a9b3406b53a9cfb288c77e8cee7
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:34.8091312Z Getting Pages deployment status...
+Deploy GitHub Pages	Deploy to GitHub Pages	2026-12-29T13:21:35.0770619Z Reported success!
+Deploy GitHub Pages	Complete job	﻿2026-12-29T13:21:35.1123758Z Evaluate and set environment url
+Deploy GitHub Pages	Complete job	2026-12-29T13:21:35.1127610Z Evaluated environment url: https://shen-yang-tw.github.io/orange-cat-stars-catcher/
+Deploy GitHub Pages	Complete job	2026-12-29T13:21:35.1128278Z Cleaning up orphan processes
+Deploy GitHub Pages	Complete job	2026-12-29T13:21:35.1389311Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/deploy-pages@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
